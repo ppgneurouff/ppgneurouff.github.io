@@ -1,0 +1,144 @@
+{
+  "lide": "Do primeiro mestrado em Neurologia do Rio de Janeiro, em 1989, ao programa de Neurologia e Neurociências de hoje.",
+  "introducao": "Cada marco do programa é um nó deste axônio. Passe o mouse ou toque nele para ver o impulso saltar de um nó ao outro.",
+  "marcos": [
+    {
+      "ano": "1989",
+      "titulo": "Começa o mestrado",
+      "texto": "O curso nasce como mestrado em Medicina, área de concentração Neurologia, por iniciativa dos professores Osvaldo José Moreira do Nascimento e Marcos Raimundo Gomes de Freitas, seu primeiro coordenador e seu primeiro vice-coordenador.",
+      "en": {
+        "titulo": "The master's program begins",
+        "texto": "The program starts as a master's in Medicine with a concentration in Neurology, at the initiative of professors Osvaldo José Moreira do Nascimento and Marcos Raimundo Gomes de Freitas, its first coordinator and first vice-coordinator."
+      },
+      "es": {
+        "titulo": "Comienza la maestría",
+        "texto": "El curso nace como maestría en Medicina, área de concentración Neurología, por iniciativa de los profesores Osvaldo José Moreira do Nascimento y Marcos Raimundo Gomes de Freitas, su primer coordinador y su primer vicecoordinador."
+      }
+    },
+    {
+      "ano": "1995",
+      "titulo": "Começa o doutorado",
+      "texto": "A procura de médicos de várias regiões do país leva à criação do doutorado. O programa foi a primeira pós-graduação stricto sensu em Neurologia do Rio de Janeiro e uma das três primeiras do Brasil.",
+      "en": {
+        "titulo": "The doctorate begins",
+        "texto": "Demand from physicians in several regions of Brazil leads to the creation of the doctorate. The program was the first stricto sensu graduate program in Neurology in Rio de Janeiro and one of the first three in Brazil."
+      },
+      "es": {
+        "titulo": "Comienza el doctorado",
+        "texto": "La demanda de médicos de varias regiones del país lleva a la creación del doctorado. El programa fue el primer posgrado stricto sensu en Neurología de Río de Janeiro y uno de los tres primeros de Brasil."
+      }
+    },
+    {
+      "ano": "2014",
+      "titulo": "Nasce a NeuroUPC",
+      "texto": "Com recursos do projeto 1611/08 MCT/Finep, a Unidade de Pesquisa Clínica em Neurologia e Neurociências é instalada no 5º andar do prédio da emergência do HUAP, vinculada ao programa.",
+      "en": {
+        "titulo": "NeuroUPC opens",
+        "texto": "With funding from MCT/Finep project 1611/08, the Clinical Research Unit in Neurology and Neuroscience is set up on the 5th floor of the HUAP emergency building, linked to the program."
+      },
+      "es": {
+        "titulo": "Nace la NeuroUPC",
+        "texto": "Con recursos del proyecto 1611/08 MCT/Finep, la Unidad de Investigación Clínica en Neurología y Neurociencias se instala en el 5.º piso del edificio de emergencias del HUAP, vinculada al programa."
+      }
+    },
+    {
+      "ano": "2019",
+      "titulo": "Nova fase na coordenação",
+      "texto": "Depois de três décadas à frente do programa, o professor Osvaldo Nascimento deixa a coordenação. Professor Emérito da UFF e membro titular da Academia Nacional de Medicina, ele segue como docente permanente.",
+      "en": {
+        "titulo": "A new phase in the coordination",
+        "texto": "After three decades leading the program, Professor Osvaldo Nascimento steps down as coordinator. Professor Emeritus at UFF and a full member of the Brazilian National Academy of Medicine, he remains a permanent faculty member."
+      },
+      "es": {
+        "titulo": "Nueva etapa en la coordinación",
+        "texto": "Después de tres décadas al frente del programa, el profesor Osvaldo Nascimento deja la coordinación. Profesor Emérito de la UFF y miembro titular de la Academia Nacional de Medicina, sigue como docente permanente."
+      }
+    },
+    {
+      "ano": "2025",
+      "titulo": "Neurologia e Neurociências",
+      "texto": "O programa passa a se chamar Programa de Pós-Graduação em Neurologia e Neurociências, o que facilita o ingresso de pesquisadores das áreas básicas. No mesmo ano, publica o planejamento estratégico 2025–2028 e começa o projeto Neurociências na Escola.",
+      "en": {
+        "titulo": "Neurology and Neuroscience",
+        "texto": "The program is renamed Graduate Program in Neurology and Neuroscience, which makes it easier for researchers from the basic sciences to join. The same year it publishes its 2025–2028 strategic plan and starts the Neuroscience at School project."
+      },
+      "es": {
+        "titulo": "Neurología y Neurociencias",
+        "texto": "El programa pasa a llamarse Programa de Posgrado en Neurología y Neurociencias, lo que facilita el ingreso de investigadores de las áreas básicas. Ese mismo año publica la planificación estratégica 2025–2028 y comienza el proyecto Neurociencias en la Escuela."
+      }
+    },
+    {
+      "ano": "2026",
+      "titulo": "Estreia o podcast",
+      "texto": "O NeuroUFF NeuroCast leva ao YouTube conversas com docentes, alunos, egressos e convidados sobre a pesquisa feita no programa.",
+      "en": {
+        "titulo": "The podcast launches",
+        "texto": "NeuroUFF NeuroCast brings to YouTube conversations with faculty, students, alumni and guests about the research done in the program."
+      },
+      "es": {
+        "titulo": "Se estrena el pódcast",
+        "texto": "El NeuroUFF NeuroCast lleva a YouTube conversaciones con docentes, estudiantes, egresados e invitados sobre la investigación del programa."
+      }
+    }
+  ],
+  "coordenacoes": [
+    {
+      "periodo": "1989–2019",
+      "nomes": "Osvaldo José Moreira do Nascimento. Primeiro vice-coordenador: Marcos Raimundo Gomes de Freitas",
+      "en": {
+        "nomes": "Osvaldo José Moreira do Nascimento. First vice-coordinator: Marcos Raimundo Gomes de Freitas"
+      },
+      "es": {
+        "nomes": "Osvaldo José Moreira do Nascimento. Primer vicecoordinador: Marcos Raimundo Gomes de Freitas"
+      }
+    },
+    {
+      "periodo": "2019",
+      "nomes": "Bruno Lima Pessoa",
+      "en": {
+        "nomes": ""
+      },
+      "es": {
+        "nomes": ""
+      }
+    },
+    {
+      "periodo": "2019–2020",
+      "nomes": "Bruno Mattos Coutinho",
+      "en": {
+        "nomes": ""
+      },
+      "es": {
+        "nomes": ""
+      }
+    },
+    {
+      "periodo": "2020–2024",
+      "nomes": "Marco Antonio Araújo-Leite e Rosa Leonôra Salerno Soares",
+      "en": {
+        "nomes": "Marco Antonio Araújo-Leite and Rosa Leonôra Salerno Soares"
+      },
+      "es": {
+        "nomes": "Marco Antonio Araújo-Leite y Rosa Leonôra Salerno Soares"
+      }
+    },
+    {
+      "periodo": "2024–2028",
+      "nomes": "Camila Castelo Branco Pupe (coordenadora) e Marcus André Acioly de Sousa (vice-coordenador)",
+      "en": {
+        "nomes": "Camila Castelo Branco Pupe (coordinator) and Marcus André Acioly de Sousa (vice-coordinator)"
+      },
+      "es": {
+        "nomes": "Camila Castelo Branco Pupe (coordinadora) y Marcus André Acioly de Sousa (vicecoordinador)"
+      }
+    }
+  ],
+  "en": {
+    "lide": "From Rio de Janeiro's first master's program in Neurology, in 1989, to today's Neurology and Neuroscience program.",
+    "introducao": "Each milestone of the program is a node on this axon. Hover over it or tap it to watch the impulse jump from node to node."
+  },
+  "es": {
+    "lide": "De la primera maestría en Neurología de Río de Janeiro, en 1989, al programa de Neurología y Neurociencias de hoy.",
+    "introducao": "Cada hito del programa es un nodo de este axón. Pase el mouse o tóquelo para ver el impulso saltar de un nodo a otro."
+  }
+}

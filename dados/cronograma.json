@@ -1,0 +1,402 @@
+{
+  "titulo": "Cronograma acadêmico 2026",
+  "introducao": "",
+  "observacao": "",
+  "eventos": [
+    {
+      "titulo": "Inscrições do processo seletivo 01/2026",
+      "tipo": "Seleção",
+      "inicio": "2026-01-20",
+      "fim": "2026-02-20",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Prova de seleção do processo 01/2026",
+      "tipo": "Seleção",
+      "inicio": "2026-02-25",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Inscrições do processo seletivo 02/2026",
+      "tipo": "Seleção",
+      "inicio": "2026-07-01",
+      "fim": "2026-08-01",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Prova de seleção do processo 02/2026",
+      "tipo": "Seleção",
+      "inicio": "2026-08-12",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Estágio probatório dos aprovados do 1º semestre",
+      "tipo": "Prazo",
+      "inicio": "2026-03-02",
+      "fim": "2026-06-15",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Estágio probatório dos aprovados do 2º semestre",
+      "tipo": "Prazo",
+      "inicio": "2026-08-17",
+      "fim": "2026-12-17",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Formulário de autoavaliação (docentes e discentes)",
+      "tipo": "Prazo",
+      "inicio": "2026-06-02",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Formulário de autoavaliação (docentes e discentes)",
+      "tipo": "Prazo",
+      "inicio": "2026-11-30",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Relatório de produção docente-discente",
+      "tipo": "Prazo",
+      "inicio": "2026-06-24",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Relatório de produção docente-discente",
+      "tipo": "Prazo",
+      "inicio": "2026-12-16",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Bioestatística I",
+      "tipo": "Disciplina",
+      "inicio": "2026-03-06",
+      "fim": "2026-07-03",
+      "semanal": true,
+      "a_definir": false,
+      "detalhe": "Obrigatória",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Introdução às Neurociências",
+      "tipo": "Disciplina",
+      "inicio": "2026-03-04",
+      "fim": "2026-09-26",
+      "semanal": true,
+      "a_definir": false,
+      "detalhe": "Obrigatória",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Redação Científica",
+      "tipo": "Disciplina",
+      "inicio": "2026-03-02",
+      "fim": "2026-06-30",
+      "semanal": true,
+      "a_definir": false,
+      "detalhe": "Optativa",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Metodologia de Pesquisa",
+      "tipo": "Disciplina",
+      "inicio": "2026-03-03",
+      "fim": "2026-05-05",
+      "semanal": true,
+      "a_definir": false,
+      "detalhe": "Obrigatória",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Seminário de Pesquisa",
+      "tipo": "Disciplina",
+      "inicio": "2026-04-29",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Didática do Ensino Superior",
+      "tipo": "Disciplina",
+      "inicio": "2026-07-31",
+      "fim": "2026-08-28",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "Obrigatória",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Desordens Neuromusculares",
+      "tipo": "Disciplina",
+      "inicio": "2026-08-05",
+      "fim": "2026-12-09",
+      "semanal": true,
+      "a_definir": false,
+      "detalhe": "Obrigatória da linha de pesquisa",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Tópicos Especiais em Epidemiologia",
+      "tipo": "Disciplina",
+      "inicio": "2026-08-07",
+      "fim": "2026-10-09",
+      "semanal": true,
+      "a_definir": false,
+      "detalhe": "Obrigatória",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Desordens do Movimento",
+      "tipo": "Disciplina",
+      "inicio": "2026-10-20",
+      "fim": "2026-12-22",
+      "semanal": true,
+      "a_definir": false,
+      "detalhe": "Obrigatória da linha de pesquisa",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Seminário de Pesquisa",
+      "tipo": "Disciplina",
+      "inicio": "2026-10-30",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Ética em Pesquisa",
+      "tipo": "Disciplina",
+      "inicio": "",
+      "fim": "",
+      "semanal": false,
+      "a_definir": true,
+      "detalhe": "Obrigatória",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Reunião do Comitê Gestor",
+      "tipo": "Reunião",
+      "inicio": "2026-02-04",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Reunião do Comitê Gestor",
+      "tipo": "Reunião",
+      "inicio": "2026-03-05",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Reunião do Comitê Gestor",
+      "tipo": "Reunião",
+      "inicio": "2026-04-02",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Reunião do Comitê Gestor",
+      "tipo": "Reunião",
+      "inicio": "2026-05-06",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Reunião do Comitê Gestor",
+      "tipo": "Reunião",
+      "inicio": "2026-06-03",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Reunião do Comitê Gestor",
+      "tipo": "Reunião",
+      "inicio": "2026-07-01",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Reunião do Comitê Gestor",
+      "tipo": "Reunião",
+      "inicio": "2026-08-05",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Reunião do Comitê Gestor",
+      "tipo": "Reunião",
+      "inicio": "2026-10-07",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Reunião do Comitê Gestor",
+      "tipo": "Reunião",
+      "inicio": "2026-11-04",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Reunião do Comitê Gestor",
+      "tipo": "Reunião",
+      "inicio": "2026-12-02",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Reunião do Colegiado",
+      "tipo": "Reunião",
+      "inicio": "2026-03-25",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Reunião do Colegiado",
+      "tipo": "Reunião",
+      "inicio": "2026-06-24",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Reunião do Colegiado",
+      "tipo": "Reunião",
+      "inicio": "2026-09-24",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    },
+    {
+      "titulo": "Reunião do Colegiado",
+      "tipo": "Reunião",
+      "inicio": "2026-12-16",
+      "fim": "",
+      "semanal": false,
+      "a_definir": false,
+      "detalhe": "",
+      "local": "",
+      "link": ""
+    }
+  ],
+  "en": {
+    "titulo": "Academic calendar 2026",
+    "introducao": "",
+    "observacao": ""
+  },
+  "es": {
+    "titulo": "Calendario académico 2026",
+    "introducao": "",
+    "observacao": ""
+  }
+}

@@ -1,0 +1,520 @@
+{
+  "lide": "Como o programa acompanha a própria qualidade e o que planejou para o quadriênio 2025–2028.",
+  "processo": "Duas vezes por ano, docentes e discentes respondem ao formulário de autoavaliação do programa, nos prazos do [cronograma](/cronograma/). As respostas são lidas junto com os indicadores de formação, de produção e de egressos e com uma análise SWOT (forças, fraquezas, oportunidades e ameaças), refeita no meio e no fim de cada ano.\n\nO Comitê Gestor, que se reúne todo mês, acompanha os indicadores e as pendências. O Colegiado, que se reúne a cada trimestre, discute os resultados e aprova as mudanças. Cada fragilidade relevante gera um encaminhamento com responsável, prazo e forma de verificação, conferido na rodada seguinte.\n\nO planejamento do programa se articula ao Plano de Desenvolvimento Institucional (PDI) da UFF.",
+  "etapas": [
+    {
+      "titulo": "Diagnóstico",
+      "texto": "Formulários de docentes e discentes, indicadores de formação e de produção e análise SWOT.",
+      "en": {
+        "titulo": "Diagnosis",
+        "texto": "Faculty and student forms, training and research-output indicators and a SWOT analysis."
+      },
+      "es": {
+        "titulo": "Diagnóstico",
+        "texto": "Formularios de docentes y estudiantes, indicadores de formación y de producción y análisis FODA."
+      }
+    },
+    {
+      "titulo": "Planejamento",
+      "texto": "As fragilidades viram metas e ações, cada uma com responsável e prazo.",
+      "en": {
+        "titulo": "Planning",
+        "texto": "Weaknesses become goals and actions, each with a person in charge and a deadline."
+      },
+      "es": {
+        "titulo": "Planificación",
+        "texto": "Las debilidades se convierten en metas y acciones, cada una con responsable y plazo."
+      }
+    },
+    {
+      "titulo": "Execução",
+      "texto": "Coordenação e comissões põem em prática as ações aprovadas pelo Colegiado.",
+      "en": {
+        "titulo": "Action",
+        "texto": "The coordination team and committees carry out the actions approved by the Program Board."
+      },
+      "es": {
+        "titulo": "Ejecución",
+        "texto": "La coordinación y las comisiones llevan a cabo las acciones aprobadas por el Colegiado."
+      }
+    },
+    {
+      "titulo": "Monitoramento",
+      "texto": "O Comitê Gestor acompanha indicadores e pendências todo mês.",
+      "en": {
+        "titulo": "Monitoring",
+        "texto": "The Steering Committee reviews indicators and pending issues every month."
+      },
+      "es": {
+        "titulo": "Seguimiento",
+        "texto": "El Comité Gestor revisa indicadores y pendientes todos los meses."
+      }
+    },
+    {
+      "titulo": "Revisão",
+      "texto": "Na rodada seguinte, o Colegiado confere o que mudou e ajusta o plano.",
+      "en": {
+        "titulo": "Review",
+        "texto": "In the next round, the Program Board checks what has changed and adjusts the plan."
+      },
+      "es": {
+        "titulo": "Revisión",
+        "texto": "En la ronda siguiente, el Colegiado verifica qué cambió y ajusta el plan."
+      }
+    }
+  ],
+  "participantes": "Participam docentes permanentes e colaboradores, discentes de mestrado e de doutorado e os técnicos da secretaria. Os egressos entram no processo pelo [acompanhamento de egressos](/egressos/), que registra onde atuam e o que fizeram depois da titulação.",
+  "comissao": [],
+  "ciclos": [],
+  "planejamento": {
+    "titulo": "Planejamento estratégico 2025–2028",
+    "texto": "O planejamento organiza as metas do programa ano a ano, do lançamento de iniciativas de base, em 2025, à avaliação final do quadriênio, em 2028.",
+    "link": "https://ppgstrictoneuro.uff.br/wp-content/uploads/sites/826/2025/03/PLANEJAMENTO-ESTRATE%CC%81GICO-2025-a%CC%80-2028.pdf",
+    "arquivo": "",
+    "en": {
+      "titulo": "2025–2028 strategic plan",
+      "texto": "The plan sets the program's goals year by year, from launching its core initiatives in 2025 to the final assessment of the four-year period in 2028."
+    },
+    "es": {
+      "titulo": "Planificación estratégica 2025–2028",
+      "texto": "La planificación organiza las metas del programa año a año, desde el lanzamiento de las iniciativas de base, en 2025, hasta la evaluación final del cuatrienio, en 2028."
+    }
+  },
+  "metas": [
+    {
+      "ano": "2025",
+      "tema": "Estruturação e lançamento de iniciativas de base",
+      "itens": [
+        {
+          "titulo": "Identidade e missão do programa",
+          "descricao": "Escrever uma missão que una excelência acadêmica, impacto social e inovação, discutida com docentes e discentes em oficinas de alinhamento.",
+          "situacao": "",
+          "evidencia": "",
+          "evidencia_texto": "",
+          "en": {
+            "titulo": "The program's identity and mission",
+            "descricao": "Write a mission statement that combines academic excellence, social impact and innovation, discussed with faculty and students in alignment workshops.",
+            "evidencia_texto": ""
+          },
+          "es": {
+            "titulo": "Identidad y misión del programa",
+            "descricao": "Redactar una misión que una excelencia académica, impacto social e innovación, discutida con docentes y estudiantes en talleres de alineación.",
+            "evidencia_texto": ""
+          }
+        },
+        {
+          "titulo": "Cadastro de todos em ORCID e Scopus",
+          "descricao": "Garantir que docentes e discentes tenham ORCID e perfil no Scopus, para padronizar o acompanhamento da produção, com treinamento no uso dessas plataformas e de suas métricas.",
+          "situacao": "",
+          "evidencia": "",
+          "evidencia_texto": "",
+          "en": {
+            "titulo": "Everyone registered in ORCID and Scopus",
+            "descricao": "Make sure faculty and students have ORCID iDs and Scopus profiles, to standardize the tracking of research output, with training in these platforms and their metrics.",
+            "evidencia_texto": ""
+          },
+          "es": {
+            "titulo": "Registro de todos en ORCID y Scopus",
+            "descricao": "Garantizar que docentes y estudiantes tengan ORCID y perfil en Scopus, para estandarizar el seguimiento de la producción, con capacitación en esas plataformas y sus métricas.",
+            "evidencia_texto": ""
+          }
+        },
+        {
+          "titulo": "Início do acompanhamento de egressos",
+          "descricao": "Montar um banco de dados com a trajetória dos egressos dos últimos 15 anos (emprego, publicações e posição atual) e atualizá-lo com uma pesquisa anual sobre o impacto social da formação.",
+          "situacao": "",
+          "evidencia": "/egressos/",
+          "evidencia_texto": "Página de egressos",
+          "en": {
+            "titulo": "Start of alumni tracking",
+            "descricao": "Build a database on the careers of alumni from the last 15 years (employment, publications and current position) and update it with a yearly survey on the social impact of their training.",
+            "evidencia_texto": "Alumni page"
+          },
+          "es": {
+            "titulo": "Inicio del seguimiento de egresados",
+            "descricao": "Crear una base de datos con la trayectoria de los egresados de los últimos 15 años (empleo, publicaciones y posición actual) y actualizarla con una encuesta anual sobre el impacto social de la formación.",
+            "evidencia_texto": "Página de egresados"
+          }
+        },
+        {
+          "titulo": "Autoavaliação e análise SWOT",
+          "descricao": "Fazer uma análise SWOT inicial e definir indicadores internos para acompanhar a qualidade da produção e os avanços do programa.",
+          "situacao": "",
+          "evidencia": "",
+          "evidencia_texto": "",
+          "en": {
+            "titulo": "Self-assessment and SWOT analysis",
+            "descricao": "Carry out an initial SWOT analysis and set internal indicators to monitor the quality of research output and the program's progress.",
+            "evidencia_texto": ""
+          },
+          "es": {
+            "titulo": "Autoevaluación y análisis FODA",
+            "descricao": "Hacer un análisis FODA inicial y definir indicadores internos para seguir la calidad de la producción y los avances del programa.",
+            "evidencia_texto": ""
+          }
+        },
+        {
+          "titulo": "Início da divulgação científica",
+          "descricao": "Manter perfis nas redes sociais, com publicações semanais sobre temas de neurologia e neurociência de relevância social, em linguagem acessível.",
+          "situacao": "",
+          "evidencia": "https://www.instagram.com/ppgneurologiauff/",
+          "evidencia_texto": "Perfil no Instagram",
+          "en": {
+            "titulo": "Start of science outreach",
+            "descricao": "Keep social media profiles with weekly posts on socially relevant topics in neurology and neuroscience, in plain language.",
+            "evidencia_texto": "Instagram profile"
+          },
+          "es": {
+            "titulo": "Inicio de la divulgación científica",
+            "descricao": "Mantener perfiles en las redes sociales, con publicaciones semanales sobre temas de neurología y neurociencia de relevancia social, en lenguaje accesible.",
+            "evidencia_texto": "Perfil en Instagram"
+          }
+        }
+      ],
+      "en": {
+        "tema": "Building the base and launching core initiatives"
+      },
+      "es": {
+        "tema": "Estructuración y lanzamiento de iniciativas de base"
+      }
+    },
+    {
+      "ano": "2026",
+      "tema": "Consolidação e expansão da divulgação e da avaliação",
+      "itens": [
+        {
+          "titulo": "Acompanhamento da produção científica",
+          "descricao": "Usar Altmetrics e FWCI para avaliar o impacto da produção em periódicos e na mídia e escolher os cinco melhores produtos do ano (artigos, livros, patentes e outros) para os relatórios.",
+          "situacao": "",
+          "evidencia": "",
+          "evidencia_texto": "",
+          "en": {
+            "titulo": "Monitoring research output",
+            "descricao": "Use Altmetrics and FWCI to assess the impact of research output in journals and in the media, and choose the year's five best products (articles, books, patents and others) for the reports.",
+            "evidencia_texto": ""
+          },
+          "es": {
+            "titulo": "Seguimiento de la producción científica",
+            "descricao": "Usar Altmetrics y FWCI para evaluar el impacto de la producción en revistas y en los medios, y elegir los cinco mejores productos del año (artículos, libros, patentes y otros) para los informes.",
+            "evidencia_texto": ""
+          }
+        },
+        {
+          "titulo": "Divulgação em eventos e mídias",
+          "descricao": "Lançar um canal no YouTube ou um podcast com episódios curtos sobre neurologia, promover seminários e palestras abertos à comunidade e eventos de introdução à neurociência para estudantes do ensino médio.",
+          "situacao": "",
+          "evidencia": "https://www.youtube.com/@ppgneurologiaeneurocienciasuff",
+          "evidencia_texto": "Canal do programa no YouTube",
+          "en": {
+            "titulo": "Outreach through events and media",
+            "descricao": "Launch a YouTube channel or a podcast with short episodes on neurology, hold seminars and talks open to the community, and run introductory neuroscience events for high school students.",
+            "evidencia_texto": "The program's YouTube channel"
+          },
+          "es": {
+            "titulo": "Divulgación en eventos y medios",
+            "descricao": "Lanzar un canal de YouTube o un pódcast con episodios cortos sobre neurología, organizar seminarios y charlas abiertos a la comunidad y eventos de introducción a la neurociencia para estudiantes de secundaria.",
+            "evidencia_texto": "Canal del programa en YouTube"
+          }
+        },
+        {
+          "titulo": "Integração com a graduação e a residência",
+          "descricao": "Promover seminários e encontros interdisciplinares com a graduação e a residência e projetos de pesquisa com alunos de graduação e de pós-graduação.",
+          "situacao": "",
+          "evidencia": "",
+          "evidencia_texto": "",
+          "en": {
+            "titulo": "Links with undergraduate and residency programs",
+            "descricao": "Hold interdisciplinary seminars and meetings with undergraduate and residency programs, and research projects with undergraduate and graduate students.",
+            "evidencia_texto": ""
+          },
+          "es": {
+            "titulo": "Integración con el grado y la residencia",
+            "descricao": "Organizar seminarios y encuentros interdisciplinarios con el grado y la residencia y proyectos de investigación con estudiantes de grado y de posgrado.",
+            "evidencia_texto": ""
+          }
+        },
+        {
+          "titulo": "Internacionalização e jovens pesquisadores",
+          "descricao": "Firmar parcerias com universidades estrangeiras para intercâmbio e projetos conjuntos e incorporar pós-doutorandos a linhas de pesquisa inovadoras.",
+          "situacao": "",
+          "evidencia": "/pos-doutorandos/",
+          "evidencia_texto": "Pós-doutorandos do programa",
+          "en": {
+            "titulo": "Internationalization and early-career researchers",
+            "descricao": "Sign partnerships with universities abroad for exchanges and joint projects, and bring postdoctoral researchers into innovative research lines.",
+            "evidencia_texto": "The program's postdoctoral researchers"
+          },
+          "es": {
+            "titulo": "Internacionalización y jóvenes investigadores",
+            "descricao": "Firmar convenios con universidades extranjeras para intercambios y proyectos conjuntos e incorporar posdoctorandos a líneas de investigación innovadoras.",
+            "evidencia_texto": "Posdoctorandos del programa"
+          }
+        },
+        {
+          "titulo": "Autoavaliação duas vezes por ano",
+          "descricao": "Refazer a análise SWOT no meio e no fim do ano, com análise crítica dos avanços, e usar os resultados para recalibrar as ações dos anos seguintes.",
+          "situacao": "",
+          "evidencia": "/cronograma/",
+          "evidencia_texto": "Prazos da autoavaliação no cronograma",
+          "en": {
+            "titulo": "Self-assessment twice a year",
+            "descricao": "Redo the SWOT analysis in the middle and at the end of the year, with a critical review of progress, and use the results to recalibrate the actions planned for the following years.",
+            "evidencia_texto": "Self-assessment deadlines in the calendar"
+          },
+          "es": {
+            "titulo": "Autoevaluación dos veces al año",
+            "descricao": "Rehacer el análisis FODA a mitad y a fin de año, con un análisis crítico de los avances, y usar los resultados para recalibrar las acciones de los años siguientes.",
+            "evidencia_texto": "Plazos de la autoevaluación en el calendario"
+          }
+        }
+      ],
+      "en": {
+        "tema": "Consolidating and expanding outreach and assessment"
+      },
+      "es": {
+        "tema": "Consolidación y ampliación de la divulgación y de la evaluación"
+      }
+    },
+    {
+      "ano": "2027",
+      "tema": "Inovação e acompanhamento dos impactos sociais e acadêmicos",
+      "itens": [
+        {
+          "titulo": "Transferência de conhecimento e impacto social",
+          "descricao": "Ampliar a comunicação científica com jornalismo científico e parcerias com veículos de mídia e organizar oficinas e debates sobre neurociência aplicada a temas como saúde mental e envelhecimento.",
+          "situacao": "",
+          "evidencia": "",
+          "evidencia_texto": "",
+          "en": {
+            "titulo": "Knowledge transfer and social impact",
+            "descricao": "Expand science communication through science journalism and media partnerships, and organize workshops and debates on applied neuroscience, on topics such as mental health and aging.",
+            "evidencia_texto": ""
+          },
+          "es": {
+            "titulo": "Transferencia de conocimiento e impacto social",
+            "descricao": "Ampliar la comunicación científica con periodismo científico y alianzas con medios, y organizar talleres y debates sobre neurociencia aplicada a temas como salud mental y envejecimiento.",
+            "evidencia_texto": ""
+          }
+        },
+        {
+          "titulo": "Acompanhamento avançado dos egressos",
+          "descricao": "Registrar as contribuições dos egressos para políticas públicas, consultorias e setores sociais e econômicos e publicar relatórios anuais sobre esse impacto.",
+          "situacao": "",
+          "evidencia": "",
+          "evidencia_texto": "",
+          "en": {
+            "titulo": "In-depth alumni tracking",
+            "descricao": "Record alumni contributions to public policy, consultancies and social and economic sectors, and publish yearly reports on that impact.",
+            "evidencia_texto": ""
+          },
+          "es": {
+            "titulo": "Seguimiento avanzado de los egresados",
+            "descricao": "Registrar las contribuciones de los egresados a políticas públicas, consultorías y sectores sociales y económicos y publicar informes anuales sobre ese impacto.",
+            "evidencia_texto": ""
+          }
+        },
+        {
+          "titulo": "Inovação e ciência aberta",
+          "descricao": "Promover oficinas de inovação e de ciência aberta, com compartilhamento de dados e acesso livre à produção, e incentivar discentes a criar startups e patentes na área de neurologia.",
+          "situacao": "",
+          "evidencia": "",
+          "evidencia_texto": "",
+          "en": {
+            "titulo": "Innovation and open science",
+            "descricao": "Hold innovation and open science workshops, with data sharing and open access to research output, and encourage students to create startups and patents in neurology.",
+            "evidencia_texto": ""
+          },
+          "es": {
+            "titulo": "Innovación y ciencia abierta",
+            "descricao": "Organizar talleres de innovación y de ciencia abierta, con datos compartidos y acceso libre a la producción, e incentivar a los estudiantes a crear startups y patentes en neurología.",
+            "evidencia_texto": ""
+          }
+        },
+        {
+          "titulo": "Redes sociais e estratégia de divulgação",
+          "descricao": "Consolidar a presença do programa nas redes, chegar a novas plataformas e diversificar os formatos, com tutoriais, experiências de laboratório e visitas virtuais.",
+          "situacao": "",
+          "evidencia": "",
+          "evidencia_texto": "",
+          "en": {
+            "titulo": "Social media and outreach strategy",
+            "descricao": "Consolidate the program's social media presence, reach new platforms and diversify formats, with tutorials, lab experiences and virtual lab visits.",
+            "evidencia_texto": ""
+          },
+          "es": {
+            "titulo": "Redes sociales y estrategia de divulgación",
+            "descricao": "Consolidar la presencia del programa en las redes, llegar a nuevas plataformas y diversificar los formatos, con tutoriales, experiencias de laboratorio y visitas virtuales.",
+            "evidencia_texto": ""
+          }
+        },
+        {
+          "titulo": "Indicadores de qualidade e internacionalização",
+          "descricao": "Avaliar a produção de cada docente e discente por FWCI e Altmetrics e ampliar parcerias, participação em eventos e publicações internacionais.",
+          "situacao": "",
+          "evidencia": "",
+          "evidencia_texto": "",
+          "en": {
+            "titulo": "Quality and internationalization indicators",
+            "descricao": "Assess each faculty member's and student's output by FWCI and Altmetrics, and expand international partnerships, conference participation and publications.",
+            "evidencia_texto": ""
+          },
+          "es": {
+            "titulo": "Indicadores de calidad e internacionalización",
+            "descricao": "Evaluar la producción de cada docente y estudiante por FWCI y Altmetrics y ampliar las alianzas, la participación en eventos y las publicaciones internacionales.",
+            "evidencia_texto": ""
+          }
+        }
+      ],
+      "en": {
+        "tema": "Innovation and close monitoring of social and academic impact"
+      },
+      "es": {
+        "tema": "Innovación y seguimiento de los impactos sociales y académicos"
+      }
+    },
+    {
+      "ano": "2028",
+      "tema": "Consolidação, ajuste e avaliação final",
+      "itens": [
+        {
+          "titulo": "Os cinco melhores produtos do quadriênio",
+          "descricao": "Selecionar os cinco melhores produtos do quadriênio pelo impacto acadêmico, social e de inovação e apresentá-los num relatório final sobre o avanço do programa.",
+          "situacao": "",
+          "evidencia": "",
+          "evidencia_texto": "",
+          "en": {
+            "titulo": "The five best products of the four-year period",
+            "descricao": "Select the period's five best products for their academic, social and innovation impact and present them in a final report on the program's progress.",
+            "evidencia_texto": ""
+          },
+          "es": {
+            "titulo": "Los cinco mejores productos del cuatrienio",
+            "descricao": "Seleccionar los cinco mejores productos del cuatrienio por su impacto académico, social y de innovación y presentarlos en un informe final sobre el avance del programa.",
+            "evidencia_texto": ""
+          }
+        },
+        {
+          "titulo": "Avaliação integrada para a CAPES",
+          "descricao": "Preparar o relatório para a CAPES com as ações do quadriênio, a autoavaliação, a análise SWOT e as métricas de impacto, verificando a aderência à proposta do programa.",
+          "situacao": "",
+          "evidencia": "",
+          "evidencia_texto": "",
+          "en": {
+            "titulo": "Integrated assessment for CAPES",
+            "descricao": "Prepare the report for CAPES with the period's actions, the self-assessment, the SWOT analysis and impact metrics, checking that the program has kept to its proposal.",
+            "evidencia_texto": ""
+          },
+          "es": {
+            "titulo": "Evaluación integrada para la CAPES",
+            "descricao": "Preparar el informe para la CAPES con las acciones del cuatrienio, la autoevaluación, el análisis FODA y las métricas de impacto, verificando la adherencia a la propuesta del programa.",
+            "evidencia_texto": ""
+          }
+        },
+        {
+          "titulo": "Balanço do acompanhamento de egressos",
+          "descricao": "Concluir o relatório sobre a trajetória dos egressos e usá-lo para definir os ajustes do próximo ciclo.",
+          "situacao": "",
+          "evidencia": "",
+          "evidencia_texto": "",
+          "en": {
+            "titulo": "Review of alumni tracking",
+            "descricao": "Complete the report on alumni careers and use it to set the adjustments for the next cycle.",
+            "evidencia_texto": ""
+          },
+          "es": {
+            "titulo": "Balance del seguimiento de egresados",
+            "descricao": "Concluir el informe sobre la trayectoria de los egresados y usarlo para definir los ajustes del próximo ciclo.",
+            "evidencia_texto": ""
+          }
+        },
+        {
+          "titulo": "Planejamento do próximo quadriênio",
+          "descricao": "Começar o planejamento estratégico do quadriênio seguinte, com base na experiência acumulada.",
+          "situacao": "",
+          "evidencia": "",
+          "evidencia_texto": "",
+          "en": {
+            "titulo": "Planning the next four-year period",
+            "descricao": "Start the strategic plan for the next four-year period, based on the experience gained.",
+            "evidencia_texto": ""
+          },
+          "es": {
+            "titulo": "Planificación del próximo cuatrienio",
+            "descricao": "Iniciar la planificación estratégica del cuatrienio siguiente, con base en la experiencia acumulada.",
+            "evidencia_texto": ""
+          }
+        }
+      ],
+      "en": {
+        "tema": "Consolidation, adjustment and final assessment"
+      },
+      "es": {
+        "tema": "Consolidación, ajuste y evaluación final"
+      }
+    }
+  ],
+  "referencias": [
+    {
+      "titulo": "Formulário de autoavaliação",
+      "descricao": "Respondido por docentes e discentes nos prazos do cronograma.",
+      "link": "https://ppgstrictoneuro.uff.br/wp-content/uploads/sites/826/2025/03/FORMULA%CC%81RIO-DE-AUTOAVALIAC%CC%A7A%CC%83O.docx",
+      "en": {
+        "titulo": "Self-assessment form",
+        "descricao": "Filled in by faculty and students by the calendar deadlines."
+      },
+      "es": {
+        "titulo": "Formulario de autoevaluación",
+        "descricao": "Lo completan docentes y estudiantes en los plazos del calendario."
+      }
+    },
+    {
+      "titulo": "Regimento Interno do Programa",
+      "descricao": "Normas de credenciamento, orientação e funcionamento.",
+      "link": "https://drive.google.com/file/d/1PEofcbR0vPOltcvqGKitLbY8pubMpFL8/view?usp=sharing",
+      "en": {
+        "titulo": "Program bylaws",
+        "descricao": "Rules on faculty accreditation, supervision and how the program works."
+      },
+      "es": {
+        "titulo": "Reglamento Interno del Programa",
+        "descricao": "Normas de acreditación docente, orientación y funcionamiento."
+      }
+    },
+    {
+      "titulo": "Plano de Desenvolvimento Institucional da UFF (PDI 2023–2027)",
+      "descricao": "Planejamento da universidade ao qual o do programa se articula.",
+      "link": "https://www.uff.br/sobre/pdi/",
+      "en": {
+        "titulo": "UFF Institutional Development Plan (PDI 2023–2027)",
+        "descricao": "The university's plan, with which the program's planning is aligned."
+      },
+      "es": {
+        "titulo": "Plan de Desarrollo Institucional de la UFF (PDI 2023–2027)",
+        "descricao": "Planificación de la universidad con la que se articula la del programa."
+      }
+    },
+    {
+      "titulo": "Comissão Própria de Avaliação da UFF (CPA)",
+      "descricao": "Autoavaliação institucional da universidade.",
+      "link": "https://cpa.uff.br/",
+      "en": {
+        "titulo": "UFF Internal Assessment Committee (CPA)",
+        "descricao": "The university's institutional self-assessment."
+      },
+      "es": {
+        "titulo": "Comisión Propia de Evaluación de la UFF (CPA)",
+        "descricao": "Autoevaluación institucional de la universidad."
+      }
+    }
+  ],
+  "en": {
+    "lide": "How the program monitors its own quality and what it has planned for the 2025–2028 four-year period.",
+    "processo": "Twice a year, faculty and students fill in the program's self-assessment form, by the deadlines in the [calendar](/cronograma/). Their answers are read together with indicators on training, research output and alumni, and with a SWOT analysis (strengths, weaknesses, opportunities and threats) that is redone in the middle and at the end of each year.\n\nThe Steering Committee, which meets every month, follows the indicators and pending issues. The Program Board, which meets every quarter, discusses the results and approves changes. Each relevant weakness leads to an action with a person in charge, a deadline and a way of checking it, reviewed in the next round.\n\nThe program's planning is aligned with UFF's Institutional Development Plan (PDI).",
+    "participantes": "Permanent and collaborating faculty, master's and doctoral students and the program office staff take part. Alumni come into the process through [alumni tracking](/egressos/), which records where they work and what they have done since graduating."
+  },
+  "es": {
+    "lide": "Cómo el programa acompaña su propia calidad y qué planificó para el cuatrienio 2025–2028.",
+    "processo": "Dos veces al año, docentes y estudiantes responden el formulario de autoevaluación del programa, en los plazos del [calendario](/cronograma/). Las respuestas se analizan junto con los indicadores de formación, de producción y de egresados y con un análisis FODA (fortalezas, oportunidades, debilidades y amenazas), que se rehace a mitad y a fin de cada año.\n\nEl Comité Gestor, que se reúne todos los meses, sigue los indicadores y los pendientes. El Colegiado, que se reúne cada trimestre, discute los resultados y aprueba los cambios. Cada debilidad relevante genera una acción con responsable, plazo y forma de verificación, que se revisa en la ronda siguiente.\n\nLa planificación del programa se articula con el Plan de Desarrollo Institucional (PDI) de la UFF.",
+    "participantes": "Participan docentes permanentes y colaboradores, estudiantes de maestría y de doctorado y el personal técnico de la secretaría. Los egresados entran en el proceso por el [seguimiento de egresados](/egressos/), que registra dónde trabajan y qué hicieron después de titularse."
+  }
+}

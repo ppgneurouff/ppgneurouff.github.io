@@ -1,0 +1,71 @@
+{
+  "introducao": "O programa tem três linhas de pesquisa. Elas vão do estudo de mecanismos em modelos experimentais ao cuidado de pacientes, e muitos docentes atuam em mais de uma.",
+  "linhas": [
+    {
+      "id": "experimental",
+      "numero": 1,
+      "nome": "Neurociência Experimental",
+      "nome_curto": "Neurociência Experimental",
+      "resumo": "Mecanismos das doenças neurológicas estudados em modelos animais, celulares e computacionais.",
+      "descricao": "Investiga os processos fisiopatológicos das doenças neurológicas e possíveis abordagens terapêuticas. Os projetos usam modelos animais e celulares, algoritmos matemáticos e de inteligência artificial e métodos como histologia, biologia celular e molecular e eletrofisiologia.",
+      "en": {
+        "nome": "Experimental Neuroscience",
+        "nome_curto": "Experimental Neuroscience",
+        "resumo": "Mechanisms of neurological diseases studied in animal, cell and computational models.",
+        "descricao": "Investigates the pathophysiological processes of neurological diseases and possible therapeutic approaches. Projects use animal and cell models, mathematical and artificial intelligence algorithms, and methods such as histology, cell and molecular biology and electrophysiology."
+      },
+      "es": {
+        "nome": "Neurociencia Experimental",
+        "nome_curto": "Neurociencia Experimental",
+        "resumo": "Mecanismos de las enfermedades neurológicas estudiados en modelos animales, celulares y computacionales.",
+        "descricao": "Investiga los procesos fisiopatológicos de las enfermedades neurológicas y posibles abordajes terapéuticos. Los proyectos usan modelos animales y celulares, algoritmos matemáticos y de inteligencia artificial y métodos como histología, biología celular y molecular y electrofisiología."
+      }
+    },
+    {
+      "id": "translacional",
+      "numero": 2,
+      "nome": "Neurociência Translacional",
+      "nome_curto": "Neurociência Translacional",
+      "resumo": "Pesquisa que liga achados de laboratório às condições clínicas, em busca de novos diagnósticos e tratamentos.",
+      "descricao": "Faz a ponte entre a pesquisa básica e a clínica, relacionando achados experimentais a condições neurológicas observadas nos pacientes. Combina dados clínicos com cultura de células, genômica, proteômica e lipidômica para propor novos métodos diagnósticos, tratamentos e alvos terapêuticos.",
+      "en": {
+        "nome": "Translational Neuroscience",
+        "nome_curto": "Translational Neuroscience",
+        "resumo": "Research that links laboratory findings to clinical conditions, in search of new diagnostics and treatments.",
+        "descricao": "Bridges basic and clinical research, relating experimental findings to neurological conditions seen in patients. It combines clinical data with cell culture, genomics, proteomics and lipidomics to propose new diagnostic methods, treatments and therapeutic targets."
+      },
+      "es": {
+        "nome": "Neurociencia Traslacional",
+        "nome_curto": "Neurociencia Traslacional",
+        "resumo": "Investigación que conecta hallazgos de laboratorio con condiciones clínicas, en busca de nuevos diagnósticos y tratamientos.",
+        "descricao": "Tiende un puente entre la investigación básica y la clínica, relacionando hallazgos experimentales con condiciones neurológicas observadas en los pacientes. Combina datos clínicos con cultivo celular, genómica, proteómica y lipidómica para proponer nuevos métodos diagnósticos, tratamientos y dianas terapéuticas."
+      }
+    },
+    {
+      "id": "neurologia",
+      "numero": 3,
+      "nome": "Neurologia e seus aspectos sociais, epidemiológicos, demográficos, clínicos, investigativos e terapêuticos",
+      "nome_curto": "Neurologia",
+      "resumo": "Estudo de pacientes com doenças neurológicas, da avaliação clínica ao diagnóstico e ao tratamento.",
+      "descricao": "Estuda pacientes com doenças neurológicas, da avaliação clínica ao diagnóstico e ao tratamento, incluindo os aspectos sociais, epidemiológicos e demográficos dessas doenças. Abrange epilepsias, distúrbios do movimento, do sono, cognitivos e comportamentais, doenças neurovasculares, neuro-oncológicas, neuromusculares e autoimunes, cefaleias e distúrbios do sistema nervoso autônomo.",
+      "en": {
+        "nome": "Neurology and its social, epidemiological, demographic, clinical, investigative and therapeutic aspects",
+        "nome_curto": "Neurology",
+        "resumo": "Study of patients with neurological diseases, from clinical assessment to diagnosis and treatment.",
+        "descricao": "Studies patients with neurological diseases, from clinical assessment to diagnosis and treatment, including the social, epidemiological and demographic aspects of these diseases. It covers epilepsies; movement, sleep, cognitive and behavioral disorders; neurovascular, neuro-oncological, neuromuscular and autoimmune diseases; headaches; and disorders of the autonomic nervous system."
+      },
+      "es": {
+        "nome": "Neurología y sus aspectos sociales, epidemiológicos, demográficos, clínicos, investigativos y terapéuticos",
+        "nome_curto": "Neurología",
+        "resumo": "Estudio de pacientes con enfermedades neurológicas, de la evaluación clínica al diagnóstico y al tratamiento.",
+        "descricao": "Estudia a pacientes con enfermedades neurológicas, de la evaluación clínica al diagnóstico y al tratamiento, incluidos los aspectos sociales, epidemiológicos y demográficos de esas enfermedades. Abarca epilepsias, trastornos del movimiento, del sueño, cognitivos y conductuales, enfermedades neurovasculares, neurooncológicas, neuromusculares y autoinmunes, cefaleas y trastornos del sistema nervioso autónomo."
+      }
+    }
+  ],
+  "en": {
+    "introducao": "The program has three research lines. They range from studying mechanisms in experimental models to patient care, and many faculty members work in more than one."
+  },
+  "es": {
+    "introducao": "El programa tiene tres líneas de investigación. Van del estudio de mecanismos en modelos experimentales a la atención de pacientes, y muchos docentes actúan en más de una."
+  }
+}

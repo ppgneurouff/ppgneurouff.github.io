@@ -1,0 +1,277 @@
+{
+  "lide": "Pesquisa e formação de pesquisadores em neurologia clínica e em neurociência experimental e translacional, na Faculdade de Medicina da UFF.",
+  "ano_inicio": "1989",
+  "apresentacao": "O Programa de Pós-Graduação Stricto Sensu em Neurologia e Neurociências da Universidade Federal Fluminense forma docentes e pesquisadores que estudam o sistema nervoso e as doenças que o afetam. O curso começou em 1989 como mestrado em Neurologia e ganhou o doutorado em 1995. Foi a primeira pós-graduação stricto sensu em Neurologia do Rio de Janeiro.\n\nA pesquisa acontece na [Faculdade de Medicina](https://www.medicina.uff.br/), no Hospital Universitário Antônio Pedro (HUAP) e na Unidade de Pesquisa Clínica em Neurologia e Neurociências (NeuroUPC). Muitas perguntas nascem nos ambulatórios do hospital e voltam para eles como protocolos, registros de pacientes e propostas de tratamento.\n\nEm 2025 o programa passou a se chamar Neurologia e Neurociências. O nome acompanha uma mudança que já estava em curso: hoje médicos dividem laboratórios e salas de aula com profissionais das ciências biológicas, biomédicas e de outras áreas da saúde, como alunos e como docentes.\n\nAtualmente o programa recebe novos alunos no mestrado acadêmico, por meio de edital público.",
+  "missao": "Formar docentes e pesquisadores que unam a neurologia clínica às neurociências experimental e translacional e façam avançar o conhecimento sobre o sistema nervoso.",
+  "valores": "O trabalho do programa se apoia na ética, na empatia e no compromisso social. Queremos formar profissionais críticos e solidários, que ajudem a melhorar a qualidade de vida das pessoas, e fazer ciência em colaboração com grupos do Rio de Janeiro, de outros estados e de outros países.",
+  "objetivos": [
+    "Formar novos pesquisadores capazes de liderar ou integrar grupos de pesquisa no estado, no país e no exterior.",
+    "Ampliar a produção científica, a liderança e as parcerias internacionais dos pesquisadores mais experientes.",
+    "Manter colaboração ativa com os egressos, para sustentar redes de pesquisa e de tecnologia.",
+    "Estimular pesquisas originais e aplicáveis, com impacto social e compromisso com a saúde global."
+  ],
+  "estrutura": [
+    {
+      "titulo": "NeuroUPC",
+      "texto": "A Unidade de Pesquisa Clínica em Neurologia e Neurociências foi criada em 2014 com recursos da Finep (projeto 1611/08) e funciona no 5º andar do prédio da emergência do HUAP. É onde se recrutam e acompanham os participantes dos estudos clínicos, se aplicam escalas e protocolos e se organizam dados e amostras.",
+      "en": {
+        "titulo": "NeuroUPC",
+        "texto": "The Clinical Research Unit in Neurology and Neuroscience was created in 2014 with funding from Finep (project 1611/08) and is on the 5th floor of the HUAP emergency building. This is where clinical study participants are recruited and followed, scales and protocols are applied, and data and samples are organized."
+      },
+      "es": {
+        "titulo": "NeuroUPC",
+        "texto": "La Unidad de Investigación Clínica en Neurología y Neurociencias se creó en 2014 con recursos de la Finep (proyecto 1611/08) y funciona en el 5.º piso del edificio de emergencias del HUAP. Allí se reclutan y acompañan los participantes de los estudios clínicos, se aplican escalas y protocolos y se organizan datos y muestras."
+      }
+    },
+    {
+      "titulo": "Ambulatórios do HUAP",
+      "texto": "Os ambulatórios especializados do hospital acompanham por muitos anos pacientes com doenças neuromusculares, neuropatias, doenças neuroimunológicas, epilepsia, distúrbios do movimento e alterações cognitivas, entre outras, inclusive doenças raras. Dessa casuística saem as coortes e os registros usados nas pesquisas.",
+      "en": {
+        "titulo": "HUAP outpatient clinics",
+        "texto": "The hospital's specialized outpatient clinics follow patients for many years with neuromuscular diseases, neuropathies, neuroimmunological diseases, epilepsy, movement disorders and cognitive impairment, among others, including rare diseases. These patient series give rise to the cohorts and registries used in research."
+      },
+      "es": {
+        "titulo": "Consultorios del HUAP",
+        "texto": "Los consultorios especializados del hospital acompañan durante muchos años a pacientes con enfermedades neuromusculares, neuropatías, enfermedades neuroinmunológicas, epilepsia, trastornos del movimiento y alteraciones cognitivas, entre otras, incluidas enfermedades raras. De esa casuística surgen las cohortes y los registros usados en las investigaciones."
+      }
+    },
+    {
+      "titulo": "Neurofisiologia clínica",
+      "texto": "Eletroneuromiografia, eletroencefalografia e potenciais evocados. Para dor, fibras finas e função autonômica, há teste quantitativo de sensibilidade (QST), QSART, CHEPS e tilt-test, além de ultrassonografia de nervos e músculos.",
+      "en": {
+        "titulo": "Clinical neurophysiology",
+        "texto": "Electroneuromyography, electroencephalography and evoked potentials. For pain, small fibers and autonomic function, there is quantitative sensory testing (QST), QSART, CHEPS and tilt testing, as well as nerve and muscle ultrasound."
+      },
+      "es": {
+        "titulo": "Neurofisiología clínica",
+        "texto": "Electroneuromiografía, electroencefalografía y potenciales evocados. Para dolor, fibras finas y función autonómica, hay prueba cuantitativa de sensibilidad (QST), QSART, CHEPS y prueba de mesa basculante, además de ecografía de nervios y músculos."
+      }
+    },
+    {
+      "titulo": "Laboratórios de pesquisa básica",
+      "texto": "Laboratórios da UFF de biologia celular e molecular, genética, histopatologia e cultura de células apoiam os projetos experimentais. O LAMAAP (Laboratório de Avaliação Morfofuncional de Atividades Autonômicas e Psicomotoras) participa dos estudos de controle autonômico, exercício e envelhecimento.",
+      "en": {
+        "titulo": "Basic research laboratories",
+        "texto": "UFF laboratories in cell and molecular biology, genetics, histopathology and cell culture support the experimental projects. LAMAAP (Laboratory for the Morphofunctional Assessment of Autonomic and Psychomotor Activities) takes part in studies of autonomic control, exercise and aging."
+      },
+      "es": {
+        "titulo": "Laboratorios de investigación básica",
+        "texto": "Laboratorios de la UFF de biología celular y molecular, genética, histopatología y cultivo celular apoyan los proyectos experimentales. El LAMAAP (Laboratorio de Evaluación Morfofuncional de Actividades Autonómicas y Psicomotoras) participa en los estudios de control autonómico, ejercicio y envejecimiento."
+      }
+    },
+    {
+      "titulo": "Biblioteca e periódicos",
+      "texto": "Alunos e docentes usam a Biblioteca da Faculdade de Medicina e o Portal de Periódicos da CAPES, que também pode ser acessado de fora da universidade pela CAFe. Dissertações e teses defendidas ficam no Repositório Institucional da UFF, em acesso aberto.",
+      "en": {
+        "titulo": "Library and journals",
+        "texto": "Students and faculty use the School of Medicine Library and the CAPES Journals Portal, which can also be accessed from outside the university through CAFe. Defended dissertations and theses are kept in the UFF Institutional Repository, in open access."
+      },
+      "es": {
+        "titulo": "Biblioteca y revistas",
+        "texto": "Estudiantes y docentes usan la Biblioteca de la Facultad de Medicina y el Portal de Periódicos de la CAPES, al que también se puede acceder desde fuera de la universidad mediante CAFe. Las disertaciones y tesis defendidas quedan en el Repositorio Institucional de la UFF, en acceso abierto."
+      }
+    }
+  ],
+  "divulgacao": [
+    {
+      "titulo": "NeuroUFF NeuroCast",
+      "texto": "O podcast do programa reúne docentes, alunos, egressos e convidados para falar de pesquisa em linguagem acessível.",
+      "link": "https://www.youtube.com/@ppgneurologiaeneurocienciasuff",
+      "link_texto": "Ouvir no YouTube",
+      "en": {
+        "titulo": "NeuroUFF NeuroCast",
+        "texto": "The program's podcast brings together faculty, students, alumni and guests to talk about research in plain language (in Portuguese).",
+        "link_texto": "Listen on YouTube"
+      },
+      "es": {
+        "titulo": "NeuroUFF NeuroCast",
+        "texto": "El pódcast del programa reúne a docentes, estudiantes, egresados e invitados para hablar de investigación en un lenguaje accesible (en portugués).",
+        "link_texto": "Escuchar en YouTube"
+      }
+    },
+    {
+      "titulo": "Neurociências na Escola",
+      "texto": "Desde 2025, docentes e pós-graduandos levam a escolas da educação básica atividades práticas sobre o cérebro e o sistema nervoso.",
+      "link": "",
+      "link_texto": "",
+      "en": {
+        "titulo": "Neuroscience at School",
+        "texto": "Since 2025, faculty and graduate students have taken hands-on activities about the brain and the nervous system to primary and secondary schools.",
+        "link_texto": ""
+      },
+      "es": {
+        "titulo": "Neurociencias en la Escuela",
+        "texto": "Desde 2025, docentes y estudiantes de posgrado llevan a escuelas de educación básica actividades prácticas sobre el cerebro y el sistema nervioso.",
+        "link_texto": ""
+      }
+    },
+    {
+      "titulo": "Seminários e defesas",
+      "texto": "Os seminários de pesquisa e as defesas de dissertação e de tese são abertos ao público. As datas ficam no cronograma.",
+      "link": "/cronograma/",
+      "link_texto": "Ver o cronograma",
+      "en": {
+        "titulo": "Seminars and defenses",
+        "texto": "Research seminars and dissertation and thesis defenses are open to the public. Dates are listed in the calendar.",
+        "link_texto": "See the calendar"
+      },
+      "es": {
+        "titulo": "Seminarios y defensas",
+        "texto": "Los seminarios de investigación y las defensas de disertación y de tesis son abiertos al público. Las fechas están en el calendario.",
+        "link_texto": "Ver el calendario"
+      }
+    }
+  ],
+  "parcerias_texto": "O programa mantém colaborações de pesquisa com unidades da própria UFF e com instituições do estado, do país e do exterior.",
+  "parcerias": [
+    {
+      "grupo": "Na UFF",
+      "instituicoes": [
+        "Instituto de Biologia",
+        "Instituto de Fisiologia",
+        "Instituto de Matemática",
+        "Instituto de Psicologia",
+        "Escola de Engenharia",
+        "Hospital Universitário Antônio Pedro (HUAP)",
+        "NeuroUPC"
+      ],
+      "en": {
+        "grupo": "At UFF",
+        "instituicoes": [
+          "Institute of Biology",
+          "Institute of Physiology",
+          "Institute of Mathematics",
+          "Institute of Psychology",
+          "School of Engineering",
+          "Antônio Pedro University Hospital (HUAP)",
+          "NeuroUPC"
+        ]
+      },
+      "es": {
+        "grupo": "En la UFF",
+        "instituicoes": [
+          "Instituto de Biología",
+          "Instituto de Fisiología",
+          "Instituto de Matemática",
+          "Instituto de Psicología",
+          "Escuela de Ingeniería",
+          "Hospital Universitario Antônio Pedro (HUAP)",
+          "NeuroUPC"
+        ]
+      }
+    },
+    {
+      "grupo": "No Rio de Janeiro",
+      "instituicoes": [
+        "Universidade do Estado do Rio de Janeiro (UERJ)",
+        "Universidade Federal do Rio de Janeiro (UFRJ)",
+        "Universidade Federal do Estado do Rio de Janeiro (UNIRIO)",
+        "Instituto Estadual do Cérebro Paulo Niemeyer",
+        "Rede Sarah de Hospitais de Reabilitação",
+        "Fundação Oswaldo Cruz (Fiocruz)"
+      ],
+      "en": {
+        "grupo": "In Rio de Janeiro",
+        "instituicoes": [
+          "Universidade do Estado do Rio de Janeiro (UERJ)",
+          "Universidade Federal do Rio de Janeiro (UFRJ)",
+          "Universidade Federal do Estado do Rio de Janeiro (UNIRIO)",
+          "Paulo Niemeyer State Brain Institute",
+          "Sarah Network of Rehabilitation Hospitals",
+          "Fundação Oswaldo Cruz (Fiocruz)"
+        ]
+      },
+      "es": {
+        "grupo": "En Río de Janeiro",
+        "instituicoes": [
+          "Universidade do Estado do Rio de Janeiro (UERJ)",
+          "Universidade Federal do Rio de Janeiro (UFRJ)",
+          "Universidade Federal do Estado do Rio de Janeiro (UNIRIO)",
+          "Instituto Estatal del Cerebro Paulo Niemeyer",
+          "Red Sarah de Hospitales de Rehabilitación",
+          "Fundação Oswaldo Cruz (Fiocruz)"
+        ]
+      }
+    },
+    {
+      "grupo": "Em outros estados",
+      "instituicoes": [
+        "Universidade de São Paulo (USP), em São Paulo e em Ribeirão Preto",
+        "Universidade Federal de Uberlândia (UFU)",
+        "Universidade Estadual de Montes Claros (Unimontes)"
+      ],
+      "en": {
+        "grupo": "In other Brazilian states",
+        "instituicoes": [
+          "Universidade de São Paulo (USP), in São Paulo and Ribeirão Preto",
+          "Universidade Federal de Uberlândia (UFU)",
+          "Universidade Estadual de Montes Claros (Unimontes)"
+        ]
+      },
+      "es": {
+        "grupo": "En otros estados de Brasil",
+        "instituicoes": [
+          "Universidade de São Paulo (USP), en São Paulo y en Ribeirão Preto",
+          "Universidade Federal de Uberlândia (UFU)",
+          "Universidade Estadual de Montes Claros (Unimontes)"
+        ]
+      }
+    },
+    {
+      "grupo": "No exterior",
+      "instituicoes": [
+        "University of Kansas (Estados Unidos)",
+        "Cleveland State University (Estados Unidos)",
+        "Rush University Medical Center (Estados Unidos)",
+        "Erasmus MC (Países Baixos)",
+        "Peripheral Nerve Society"
+      ],
+      "en": {
+        "grupo": "Abroad",
+        "instituicoes": [
+          "University of Kansas (United States)",
+          "Cleveland State University (United States)",
+          "Rush University Medical Center (United States)",
+          "Erasmus MC (Netherlands)",
+          "Peripheral Nerve Society"
+        ]
+      },
+      "es": {
+        "grupo": "En el exterior",
+        "instituicoes": [
+          "University of Kansas (Estados Unidos)",
+          "Cleveland State University (Estados Unidos)",
+          "Rush University Medical Center (Estados Unidos)",
+          "Erasmus MC (Países Bajos)",
+          "Peripheral Nerve Society"
+        ]
+      }
+    }
+  ],
+  "en": {
+    "lide": "Research and research training in clinical neurology and in experimental and translational neuroscience, at the UFF School of Medicine.",
+    "apresentacao": "The Graduate Program (stricto sensu) in Neurology and Neuroscience at the Universidade Federal Fluminense trains faculty and researchers who study the nervous system and the diseases that affect it. The program began in 1989 as a master's in Neurology and added the doctorate in 1995. It was the first stricto sensu graduate program in Neurology in Rio de Janeiro.\n\nResearch takes place at the [School of Medicine](https://www.medicina.uff.br/), at Antônio Pedro University Hospital (HUAP) and at the Clinical Research Unit in Neurology and Neuroscience (NeuroUPC). Many questions arise in the hospital's outpatient clinics and return to them as protocols, patient registries and treatment proposals.\n\nIn 2025 the program was renamed Neurology and Neuroscience. The name reflects a change already under way: physicians now share laboratories and classrooms with professionals from the biological and biomedical sciences and other health fields, as students and as faculty.\n\nThe program currently admits new students to its academic master's through a public call for applications, published in Portuguese.",
+    "missao": "To train faculty and researchers who bring clinical neurology together with experimental and translational neuroscience and advance knowledge of the nervous system.",
+    "valores": "The program's work rests on ethics, empathy and social commitment. We aim to train critical, caring professionals who help improve people's quality of life, and to do science in collaboration with groups in Rio de Janeiro, in other Brazilian states and in other countries.",
+    "objetivos": [
+      "Train new researchers able to lead or join research groups in the state, in Brazil and abroad.",
+      "Expand the scientific output, leadership and international partnerships of the most experienced researchers.",
+      "Keep active collaboration with alumni to sustain research and technology networks.",
+      "Encourage original, applicable research with social impact and a commitment to global health."
+    ],
+    "parcerias_texto": "The program has research collaborations with other UFF units and with institutions in the state, across Brazil and abroad."
+  },
+  "es": {
+    "lide": "Investigación y formación de investigadores en neurología clínica y en neurociencia experimental y traslacional, en la Facultad de Medicina de la UFF.",
+    "apresentacao": "El Programa de Posgrado Stricto Sensu en Neurología y Neurociencias de la Universidade Federal Fluminense forma docentes e investigadores que estudian el sistema nervioso y las enfermedades que lo afectan. El curso comenzó en 1989 como maestría en Neurología y sumó el doctorado en 1995. Fue el primer posgrado stricto sensu en Neurología de Río de Janeiro.\n\nLa investigación se realiza en la [Facultad de Medicina](https://www.medicina.uff.br/), en el Hospital Universitario Antônio Pedro (HUAP) y en la Unidad de Investigación Clínica en Neurología y Neurociencias (NeuroUPC). Muchas preguntas nacen en los consultorios del hospital y vuelven a ellos como protocolos, registros de pacientes y propuestas de tratamiento.\n\nEn 2025 el programa pasó a llamarse Neurología y Neurociencias. El nombre acompaña un cambio que ya estaba en marcha: hoy los médicos comparten laboratorios y aulas con profesionales de las ciencias biológicas, biomédicas y de otras áreas de la salud, como estudiantes y como docentes.\n\nActualmente el programa recibe nuevos estudiantes en la maestría académica mediante convocatoria pública, publicada en portugués.",
+    "missao": "Formar docentes e investigadores que unan la neurología clínica con las neurociencias experimental y traslacional y hagan avanzar el conocimiento sobre el sistema nervioso.",
+    "valores": "El trabajo del programa se apoya en la ética, la empatía y el compromiso social. Queremos formar profesionales críticos y solidarios, que ayuden a mejorar la calidad de vida de las personas, y hacer ciencia en colaboración con grupos de Río de Janeiro, de otros estados de Brasil y de otros países.",
+    "objetivos": [
+      "Formar nuevos investigadores capaces de liderar o integrar grupos de investigación en el estado, en el país y en el exterior.",
+      "Ampliar la producción científica, el liderazgo y las alianzas internacionales de los investigadores con más experiencia.",
+      "Mantener una colaboración activa con los egresados para sostener redes de investigación y de tecnología.",
+      "Estimular investigaciones originales y aplicables, con impacto social y compromiso con la salud global."
+    ],
+    "parcerias_texto": "El programa mantiene colaboraciones de investigación con unidades de la propia UFF y con instituciones del estado, del país y del exterior."
+  }
+}

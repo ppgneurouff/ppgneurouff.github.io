@@ -1,0 +1,464 @@
+{
+  "introducao": "",
+  "docentes": [
+    {
+      "nome": "Abelardo de Queiroz Campos Araújo",
+      "categoria": "Permanente",
+      "linhas": [
+        "neurologia"
+      ],
+      "email": "abelardo@ufrj.br",
+      "lattes": "http://lattes.cnpq.br/7314043785894098",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/abelardo-de-queiroz-campos-araujo.jpg"
+    },
+    {
+      "nome": "Alexandre Ribeiro Fernandes",
+      "categoria": "Permanente",
+      "linhas": [
+        "neurologia"
+      ],
+      "email": "afernandes@id.uff.br",
+      "lattes": "http://lattes.cnpq.br/3751428093323772",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/alexandre-ribeiro-fernandes.jpg"
+    },
+    {
+      "nome": "Bruno Lima Pessoa",
+      "categoria": "Permanente",
+      "linhas": [
+        "translacional",
+        "neurologia"
+      ],
+      "email": "brunopessoa@id.uff.br",
+      "lattes": "http://lattes.cnpq.br/2085372347799455",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/bruno-lima-pessoa.jpg"
+    },
+    {
+      "nome": "Camila Castelo Branco Pupe",
+      "categoria": "Permanente",
+      "linhas": [
+        "translacional",
+        "neurologia"
+      ],
+      "email": "cpupe@id.uff.br",
+      "lattes": "http://lattes.cnpq.br/8101968702535463",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/camila-castelo-branco-pupe.jpg"
+    },
+    {
+      "nome": "Cláudio César Cirne dos Santos Pessanha",
+      "categoria": "Permanente",
+      "linhas": [
+        "experimental"
+      ],
+      "email": "claudiocirne@id.uff.br",
+      "lattes": "http://lattes.cnpq.br/8145853354416687",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/claudio-cesar-cirne-dos-santos-pessanha.jpg"
+    },
+    {
+      "nome": "Diogo Goulart Correa",
+      "categoria": "Permanente",
+      "linhas": [
+        "translacional",
+        "neurologia"
+      ],
+      "email": "diogogoulartcorrea@yahoo.com.br",
+      "lattes": "http://lattes.cnpq.br/1044206348854089",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/diogo-goulart-correa.jpg"
+    },
+    {
+      "nome": "Gabriel Dias Rodrigues",
+      "categoria": "Permanente",
+      "linhas": [
+        "translacional",
+        "neurologia"
+      ],
+      "email": "gabrieldias@id.uff.br",
+      "lattes": "http://lattes.cnpq.br/3780856484988484",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/gabriel-dias-rodrigues.jpg"
+    },
+    {
+      "nome": "Gabriel Rodríguez de Freitas",
+      "categoria": "Permanente",
+      "linhas": [
+        "neurologia"
+      ],
+      "email": "grdefreitas@gmail.com",
+      "lattes": "http://lattes.cnpq.br/1711374821884948",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/gabriel-rodriguez-de-freitas.jpg"
+    },
+    {
+      "nome": "Isabella D’Andrea Meira",
+      "categoria": "Permanente",
+      "linhas": [
+        "neurologia"
+      ],
+      "email": "isadandrea@yahoo.com.br",
+      "lattes": "http://lattes.cnpq.br/8416830819790686",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/isabella-dandrea-meira.jpg"
+    },
+    {
+      "nome": "Izabel Christina Nunes de Palmer Paixão",
+      "categoria": "Permanente",
+      "linhas": [
+        "experimental"
+      ],
+      "email": "izabelpaixao@id.uff.br",
+      "lattes": "http://lattes.cnpq.br/3007049156248946",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/izabel-christina-nunes-de-palmer-paixao.jpg"
+    },
+    {
+      "nome": "Izabela Jardim Rodrigues Pitta",
+      "categoria": "Permanente",
+      "linhas": [
+        "neurologia"
+      ],
+      "email": "izabelapitta@id.uff.br",
+      "lattes": "http://lattes.cnpq.br/8833957506583659",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/izabela-jardim-rodrigues-pitta.jpg"
+    },
+    {
+      "nome": "Jefferson Becker",
+      "categoria": "Permanente",
+      "linhas": [
+        "translacional",
+        "neurologia"
+      ],
+      "email": "jeffersonbecker@hotmail.com",
+      "lattes": "http://lattes.cnpq.br/9577913835570863",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/jefferson-becker.jpg"
+    },
+    {
+      "nome": "Júlio César Claudino dos Santos",
+      "categoria": "Permanente",
+      "linhas": [
+        "translacional"
+      ],
+      "email": "drjuliosantos@gmail.com",
+      "lattes": "http://lattes.cnpq.br/0464857227109559",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/julio-cesar-claudino-dos-santos.jpg"
+    },
+    {
+      "nome": "Licínio Esmeraldo da Silva",
+      "categoria": "Permanente",
+      "linhas": [
+        "neurologia"
+      ],
+      "email": "liciniosilva@id.uff.br",
+      "lattes": "http://lattes.cnpq.br/2696947986908706",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/licinio-esmeraldo-da-silva.jpg"
+    },
+    {
+      "nome": "Marco Antônio Araújo Leite",
+      "categoria": "Permanente",
+      "linhas": [
+        "translacional",
+        "neurologia"
+      ],
+      "email": "maaraujoleite@id.uff.br",
+      "lattes": "http://lattes.cnpq.br/1723673475960127",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/marco-antonio-araujo-leite.jpg"
+    },
+    {
+      "nome": "Osvaldo José Moreira do Nascimento",
+      "categoria": "Permanente",
+      "linhas": [
+        "translacional",
+        "neurologia"
+      ],
+      "email": "osvaldo_nascimento@hotmail.com",
+      "lattes": "http://lattes.cnpq.br/2844917988504720",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/osvaldo-jose-moreira-do-nascimento.jpg"
+    },
+    {
+      "nome": "Raquel Quimas Molina",
+      "categoria": "Permanente",
+      "linhas": [
+        "neurologia"
+      ],
+      "email": "rmolina@id.uff.br",
+      "lattes": "http://lattes.cnpq.br/7202951059385660",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/raquel-quimas-molina.jpg"
+    },
+    {
+      "nome": "Adriana Rocha Brito",
+      "categoria": "Colaborador",
+      "linhas": [],
+      "email": "adriana_brito@id.uff.br",
+      "lattes": "http://lattes.cnpq.br/6655919294150574",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/adriana-rocha-brito.jpg"
+    },
+    {
+      "nome": "Elton Hiroshi Matsushima",
+      "categoria": "Colaborador",
+      "linhas": [
+        "translacional",
+        "neurologia"
+      ],
+      "email": "eh_matsushima@id.uff.br",
+      "lattes": "http://lattes.cnpq.br/3479621829992344",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/elton-hiroshi-matsushima.jpg"
+    },
+    {
+      "nome": "Fabrício Diniz de Lima",
+      "categoria": "Colaborador",
+      "linhas": [],
+      "email": "fabriciodz@gmail.com",
+      "lattes": "http://lattes.cnpq.br/5259088773838715",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/fabricio-diniz-de-lima.jpg"
+    },
+    {
+      "nome": "Fernanda Cristina Rueda Lopes",
+      "categoria": "Colaborador",
+      "linhas": [
+        "translacional",
+        "neurologia"
+      ],
+      "email": "frueda81@hotmail.com",
+      "lattes": "http://lattes.cnpq.br/3521587172596344",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/fernanda-cristina-rueda-lopes.jpg"
+    },
+    {
+      "nome": "Jano Alves de Souza",
+      "categoria": "Colaborador",
+      "linhas": [
+        "neurologia"
+      ],
+      "email": "souzajano@gmail.com",
+      "lattes": "http://lattes.cnpq.br/8801248036098074",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/jano-alves-de-souza.jpg"
+    },
+    {
+      "nome": "Márcia Rodrigues Amorim",
+      "categoria": "Colaborador",
+      "linhas": [],
+      "email": "marciaamorim@id.uff.br",
+      "lattes": "http://lattes.cnpq.br/4751064542106755",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/marcia-rodrigues-amorim.jpg"
+    },
+    {
+      "nome": "Pedro Telles Cougo Pinto",
+      "categoria": "Colaborador",
+      "linhas": [],
+      "email": "cougo.pedro@gmail.com",
+      "lattes": "http://lattes.cnpq.br/3838338098047321",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/pedro-telles-cougo-pinto.jpg"
+    },
+    {
+      "nome": "Ana Carolina de Mello Alves Rodrigues",
+      "categoria": "Externo",
+      "linhas": [
+        "translacional",
+        "neurologia"
+      ],
+      "email": "acmarodrigues@gmail.com",
+      "lattes": "http://lattes.cnpq.br/0189811042989521",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/ana-carolina-de-mello-alves-rodrigues.jpg"
+    },
+    {
+      "nome": "Bruno Mattos Coutinho",
+      "categoria": "Externo",
+      "linhas": [],
+      "email": "bmcoutinho@gmail.com",
+      "lattes": "http://lattes.cnpq.br/1864251126113953",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/bruno-mattos-coutinho.jpg"
+    },
+    {
+      "nome": "Clynton Lourenço Correa",
+      "categoria": "Externo",
+      "linhas": [],
+      "email": "clyntoncorrea@gmail.com",
+      "lattes": "http://lattes.cnpq.br/4816882323293632",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/clynton-lourenco-correa.jpg"
+    },
+    {
+      "nome": "Elizandra Garcia da Silva",
+      "categoria": "Externo",
+      "linhas": [],
+      "email": "elizandragarcia@hotmail.com",
+      "lattes": "http://lattes.cnpq.br/1822479471813746",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/elizandra-garcia-da-silva.jpg"
+    },
+    {
+      "nome": "Jairo Werner",
+      "categoria": "Externo",
+      "linhas": [],
+      "email": "jairowerner100@gmail.com",
+      "lattes": "http://lattes.cnpq.br/7176685293384627",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/jairo-werner.jpg"
+    },
+    {
+      "nome": "Márcio Moacyr de Vasconcelos",
+      "categoria": "Externo",
+      "linhas": [],
+      "email": "mmdvascon@gmail.com",
+      "lattes": "http://lattes.cnpq.br/8816279313144582",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/marcio-moacyr-de-vasconcelos.jpg"
+    },
+    {
+      "nome": "Marcus André Acioly de Sousa",
+      "categoria": "Externo",
+      "linhas": [
+        "translacional",
+        "neurologia"
+      ],
+      "email": "marcusacioly@yahoo.com.br",
+      "lattes": "http://lattes.cnpq.br/2597262972255276",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/marcus-andre-acioly-de-sousa.jpg"
+    },
+    {
+      "nome": "Pedro Paulo da Silva Soares",
+      "categoria": "Externo",
+      "linhas": [
+        "translacional"
+      ],
+      "email": "ppssoares@id.uff.br",
+      "lattes": "http://lattes.cnpq.br/8849008666380358",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/pedro-paulo-da-silva-soares.jpg"
+    },
+    {
+      "nome": "Rosa Leonôra Salerno Soares",
+      "categoria": "Externo",
+      "linhas": [],
+      "email": "rosaleonora@gmail.com",
+      "lattes": "http://lattes.cnpq.br/4236328959320774",
+      "area": "",
+      "orcid": "",
+      "scholar": "",
+      "orientandos": false,
+      "foto": "/midia/pessoas/rosa-leonora-salerno-soares.jpg"
+    }
+  ],
+  "en": {
+    "introducao": ""
+  },
+  "es": {
+    "introducao": ""
+  }
+}

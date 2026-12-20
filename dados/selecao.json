@@ -1,0 +1,242 @@
+{
+  "introducao": "O programa seleciona alunos para o mestrado acadêmico por edital público. Requisitos, documentos, vagas e etapas estão sempre no edital, e as datas também aparecem no cronograma.",
+  "editais": [
+    {
+      "titulo": "Edital 01/2026 – Mestrado Acadêmico",
+      "situacao": "Encerrado",
+      "resumo": "",
+      "link": "https://drive.google.com/file/d/1mwvLd3fs1kVRtTtZQnwXWPYOoQNjlDVj/view?usp=sharing",
+      "en": {
+        "titulo": "Call 01/2026 – Academic Master's",
+        "resumo": ""
+      },
+      "es": {
+        "titulo": "Convocatoria 01/2026 – Maestría Académica",
+        "resumo": ""
+      }
+    }
+  ],
+  "materiais": [
+    {
+      "titulo": "Modelo de projeto de pesquisa",
+      "descricao": "",
+      "link": "https://drive.google.com/file/d/1TceC_5k0o3xZ7bV-AxIJe66KHgJQVVfd/view?usp=drivesdk",
+      "en": {
+        "titulo": "Research proposal template",
+        "descricao": ""
+      },
+      "es": {
+        "titulo": "Modelo de proyecto de investigación",
+        "descricao": ""
+      }
+    },
+    {
+      "titulo": "Modelo de carta de orientação",
+      "descricao": "",
+      "link": "https://docs.google.com/document/d/1mKtrk6_QFaunRwopl6ye5XDtcGpgwufh/edit?usp=sharing",
+      "en": {
+        "titulo": "Advisor letter template",
+        "descricao": ""
+      },
+      "es": {
+        "titulo": "Modelo de carta de orientación",
+        "descricao": ""
+      }
+    },
+    {
+      "titulo": "Bibliografia de Neurologia",
+      "descricao": "",
+      "link": "https://drive.google.com/file/d/13G8k8vttrPKbFTVpVphpq7c0Ra69AVsS/view?usp=sharing",
+      "en": {
+        "titulo": "Neurology reading list",
+        "descricao": ""
+      },
+      "es": {
+        "titulo": "Bibliografía de Neurología",
+        "descricao": ""
+      }
+    },
+    {
+      "titulo": "Capítulos indicados de Neurologia",
+      "descricao": "",
+      "link": "https://docs.google.com/document/d/1TVEW2LDSWQsAV_8J3M8nwfPL901WfaLv/edit?usp=drivesdk",
+      "en": {
+        "titulo": "Recommended Neurology chapters",
+        "descricao": ""
+      },
+      "es": {
+        "titulo": "Capítulos recomendados de Neurología",
+        "descricao": ""
+      }
+    },
+    {
+      "titulo": "Bibliografia de Neurociências",
+      "descricao": "",
+      "link": "https://drive.google.com/file/d/1npS92eYtQZi9V8Fw0qy_m8zF2NGC2U5g/view?usp=sharing",
+      "en": {
+        "titulo": "Neuroscience reading list",
+        "descricao": ""
+      },
+      "es": {
+        "titulo": "Bibliografía de Neurociencias",
+        "descricao": ""
+      }
+    },
+    {
+      "titulo": "Capítulos indicados de Neurociências",
+      "descricao": "",
+      "link": "https://docs.google.com/document/d/1TV2PbOBdmM45aE3Leu0HebIveqGq6o99/edit?usp=drivesdk",
+      "en": {
+        "titulo": "Recommended Neuroscience chapters",
+        "descricao": ""
+      },
+      "es": {
+        "titulo": "Capítulos recomendados de Neurociencias",
+        "descricao": ""
+      }
+    }
+  ],
+  "taxa": {
+    "titulo": "Taxa de inscrição (GRU)",
+    "texto": "Emitida no sistema de pagamentos da UFF. O valor e as condições estão no edital.",
+    "link": "https://app.uff.br/pasuff/pagamentos_pag_tesouro/new?servico_id=216",
+    "en": {
+      "titulo": "Application fee (GRU)",
+      "texto": "Issued through the UFF payment system. The amount and conditions are set out in the call."
+    },
+    "es": {
+      "titulo": "Tasa de inscripción (GRU)",
+      "texto": "Se emite en el sistema de pagos de la UFF. El valor y las condiciones están en la convocatoria."
+    }
+  },
+  "passos": [
+    {
+      "titulo": "Leia o edital inteiro",
+      "texto": "Requisitos, documentos exigidos, número de vagas, etapas e critérios de avaliação estão no edital.",
+      "en": {
+        "titulo": "Read the whole call",
+        "texto": "Requirements, required documents, number of places, stages and evaluation criteria are in the call."
+      },
+      "es": {
+        "titulo": "Lea toda la convocatoria",
+        "texto": "Los requisitos, documentos exigidos, número de vacantes, etapas y criterios de evaluación están en la convocatoria."
+      }
+    },
+    {
+      "titulo": "Escolha a linha de pesquisa e um possível orientador",
+      "texto": "Conheça as [linhas de pesquisa](/linhas-de-pesquisa/) e os [docentes](/docentes/). A lista traz o e-mail e o currículo Lattes de cada professor.",
+      "en": {
+        "titulo": "Choose a research line and a possible advisor",
+        "texto": "Explore the [research lines](/linhas-de-pesquisa/) and the [faculty](/docentes/). The list includes each professor's e-mail and Lattes CV."
+      },
+      "es": {
+        "titulo": "Elija la línea de investigación y un posible orientador",
+        "texto": "Conozca las [líneas de investigación](/linhas-de-pesquisa/) y los [docentes](/docentes/). La lista trae el correo y el currículum Lattes de cada profesor."
+      }
+    },
+    {
+      "titulo": "Prepare os documentos",
+      "texto": "Use os modelos de projeto de pesquisa e de carta de orientação, quando o edital pedir.",
+      "en": {
+        "titulo": "Prepare your documents",
+        "texto": "Use the research proposal and advisor letter templates when the call requires them."
+      },
+      "es": {
+        "titulo": "Prepare los documentos",
+        "texto": "Use los modelos de proyecto de investigación y de carta de orientación cuando la convocatoria lo pida."
+      }
+    },
+    {
+      "titulo": "Pague a taxa de inscrição",
+      "texto": "Emita e pague a GRU no sistema de pagamentos da UFF antes do fim das inscrições.",
+      "en": {
+        "titulo": "Pay the application fee",
+        "texto": "Issue and pay the GRU through the UFF payment system before applications close."
+      },
+      "es": {
+        "titulo": "Pague la tasa de inscripción",
+        "texto": "Emita y pague la GRU en el sistema de pagos de la UFF antes del cierre de las inscripciones."
+      }
+    },
+    {
+      "titulo": "Faça a inscrição no prazo",
+      "texto": "As datas de inscrição e de prova ficam no edital e no [cronograma](/cronograma/).",
+      "en": {
+        "titulo": "Apply on time",
+        "texto": "Application and exam dates are in the call and in the [calendar](/cronograma/)."
+      },
+      "es": {
+        "titulo": "Inscríbase dentro del plazo",
+        "texto": "Las fechas de inscripción y de examen están en la convocatoria y en el [calendario](/cronograma/)."
+      }
+    },
+    {
+      "titulo": "Estude para a prova",
+      "texto": "A bibliografia e os capítulos indicados estão nos materiais desta página.",
+      "en": {
+        "titulo": "Prepare for the exam",
+        "texto": "The reading list and recommended chapters are among the materials on this page."
+      },
+      "es": {
+        "titulo": "Estudie para el examen",
+        "texto": "La bibliografía y los capítulos recomendados están en los materiales de esta página."
+      }
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Onde encontro o edital e os modelos de documentos?",
+      "resposta": "Nesta página, em **Edital e materiais**. Os arquivos abrem no Google Drive.",
+      "en": {
+        "pergunta": "Where can I find the call and the document templates?",
+        "resposta": "On this page, under **Call and materials**. The files open in Google Drive."
+      },
+      "es": {
+        "pergunta": "¿Dónde encuentro la convocatoria y los modelos de documentos?",
+        "resposta": "En esta página, en **Convocatoria y materiales**. Los archivos se abren en Google Drive."
+      }
+    },
+    {
+      "pergunta": "Como escolho um orientador?",
+      "resposta": "Comece pelas [linhas de pesquisa](/linhas-de-pesquisa/) e pela lista de [docentes](/docentes/), que traz o e-mail e o currículo Lattes de cada professor. Procure quem pesquisa temas próximos aos do seu projeto e escreva para essa pessoa.",
+      "en": {
+        "pergunta": "How do I choose an advisor?",
+        "resposta": "Start with the [research lines](/linhas-de-pesquisa/) and the [faculty](/docentes/) list, which includes each professor's e-mail and Lattes CV. Look for someone who researches topics close to your project and write to them."
+      },
+      "es": {
+        "pergunta": "¿Cómo elijo un orientador?",
+        "resposta": "Empiece por las [líneas de investigación](/linhas-de-pesquisa/) y por la lista de [docentes](/docentes/), que trae el correo y el currículum Lattes de cada profesor. Busque a quien investigue temas cercanos a los de su proyecto y escríbale."
+      }
+    },
+    {
+      "pergunta": "Como pago a taxa de inscrição?",
+      "resposta": "Pela GRU, emitida no [sistema de pagamentos da UFF](https://app.uff.br/pasuff/pagamentos_pag_tesouro/new?servico_id=216). O valor e as regras de pagamento estão no edital.",
+      "en": {
+        "pergunta": "How do I pay the application fee?",
+        "resposta": "With a GRU payment slip issued in the [UFF payment system](https://app.uff.br/pasuff/pagamentos_pag_tesouro/new?servico_id=216). The amount and payment rules are in the call."
+      },
+      "es": {
+        "pergunta": "¿Cómo pago la tasa de inscripción?",
+        "resposta": "Con la GRU, emitida en el [sistema de pagos de la UFF](https://app.uff.br/pasuff/pagamentos_pag_tesouro/new?servico_id=216). El valor y las reglas de pago están en la convocatoria."
+      }
+    },
+    {
+      "pergunta": "Tenho outra dúvida. Com quem falo?",
+      "resposta": "Escreva para a secretaria do programa: mpn.cmm@id.uff.br.",
+      "en": {
+        "pergunta": "I have another question. Who should I contact?",
+        "resposta": "Write to the program office: mpn.cmm@id.uff.br."
+      },
+      "es": {
+        "pergunta": "Tengo otra duda. ¿Con quién hablo?",
+        "resposta": "Escriba a la secretaría del programa: mpn.cmm@id.uff.br."
+      }
+    }
+  ],
+  "en": {
+    "introducao": "The program selects students for its academic master's through a public call for applications. Requirements, documents, number of places and stages are always set out in the call, which is published in Portuguese, and the dates also appear in the calendar."
+  },
+  "es": {
+    "introducao": "El programa selecciona estudiantes para la maestría académica mediante convocatoria pública. Los requisitos, documentos, vacantes y etapas están siempre en la convocatoria, publicada en portugués, y las fechas también aparecen en el calendario."
+  }
+}

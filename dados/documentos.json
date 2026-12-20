@@ -1,0 +1,95 @@
+{
+  "introducao": "Regimentos, planejamento e formulários do programa. Os arquivos da seleção também aparecem aqui.",
+  "grupos": [
+    {
+      "titulo": "Regimentos",
+      "descricao": "",
+      "itens": [
+        {
+          "titulo": "Regimento Interno do Programa",
+          "descricao": "Normas do PPG em Neurologia e Neurociências.",
+          "link": "https://drive.google.com/file/d/1PEofcbR0vPOltcvqGKitLbY8pubMpFL8/view?usp=sharing",
+          "arquivo": "",
+          "en": {
+            "titulo": "Program bylaws",
+            "descricao": "Rules of the Graduate Program in Neurology and Neuroscience."
+          },
+          "es": {
+            "titulo": "Reglamento Interno del Programa",
+            "descricao": "Normas del Posgrado en Neurología y Neurociencias."
+          }
+        },
+        {
+          "titulo": "Regimento da UFF",
+          "descricao": "",
+          "link": "https://drive.google.com/file/d/1QlVVkmeSrt3zAsg22ZDiGeiCGJr3rcDM/view?usp=drive_link",
+          "arquivo": "",
+          "en": {
+            "titulo": "UFF bylaws",
+            "descricao": ""
+          },
+          "es": {
+            "titulo": "Reglamento de la UFF",
+            "descricao": ""
+          }
+        }
+      ],
+      "en": {
+        "titulo": "Bylaws",
+        "descricao": ""
+      },
+      "es": {
+        "titulo": "Reglamentos",
+        "descricao": ""
+      }
+    },
+    {
+      "titulo": "Planejamento e avaliação",
+      "descricao": "",
+      "itens": [
+        {
+          "titulo": "Planejamento estratégico 2025–2028",
+          "descricao": "Metas e ações do programa para o quadriênio.",
+          "link": "https://ppgstrictoneuro.uff.br/wp-content/uploads/sites/826/2025/03/PLANEJAMENTO-ESTRATE%CC%81GICO-2025-a%CC%80-2028.pdf",
+          "arquivo": "",
+          "en": {
+            "titulo": "2025–2028 strategic plan",
+            "descricao": "The program's goals and actions for the four-year period."
+          },
+          "es": {
+            "titulo": "Planificación estratégica 2025–2028",
+            "descricao": "Metas y acciones del programa para el cuatrienio."
+          }
+        },
+        {
+          "titulo": "Formulário de autoavaliação",
+          "descricao": "Preenchido por docentes e discentes nos prazos do cronograma.",
+          "link": "https://ppgstrictoneuro.uff.br/wp-content/uploads/sites/826/2025/03/FORMULA%CC%81RIO-DE-AUTOAVALIAC%CC%A7A%CC%83O.docx",
+          "arquivo": "",
+          "en": {
+            "titulo": "Self-assessment form",
+            "descricao": "Completed by faculty and students by the calendar deadlines."
+          },
+          "es": {
+            "titulo": "Formulario de autoevaluación",
+            "descricao": "Lo completan docentes y estudiantes en los plazos del calendario."
+          }
+        }
+      ],
+      "en": {
+        "titulo": "Planning and assessment",
+        "descricao": ""
+      },
+      "es": {
+        "titulo": "Planificación y evaluación",
+        "descricao": ""
+      }
+    }
+  ],
+  "en": {
+    "introducao": "The program's bylaws, planning documents and forms. Admission files also appear here."
+  },
+  "es": {
+    "introducao": "Reglamentos, planificación y formularios del programa. Los archivos de la selección también aparecen aquí."
+  }
+}

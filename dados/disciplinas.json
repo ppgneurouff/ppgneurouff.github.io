@@ -1,0 +1,234 @@
+{
+  "introducao": "",
+  "disciplinas": [
+    {
+      "nome": "Bioestatística I",
+      "codigo": "",
+      "nivel": [
+        "Mestrado"
+      ],
+      "tipo": "Obrigatória",
+      "carga_horaria": 60,
+      "creditos": 4,
+      "responsaveis": "",
+      "ementa": ""
+    },
+    {
+      "nome": "Bioestatística II",
+      "codigo": "",
+      "nivel": [
+        "Doutorado"
+      ],
+      "tipo": "Obrigatória",
+      "carga_horaria": 60,
+      "creditos": 4,
+      "responsaveis": "",
+      "ementa": ""
+    },
+    {
+      "nome": "Distúrbios do Movimento",
+      "codigo": "",
+      "nivel": [
+        "Mestrado",
+        "Doutorado"
+      ],
+      "tipo": "Optativa",
+      "carga_horaria": 180,
+      "creditos": 12,
+      "responsaveis": "",
+      "ementa": ""
+    },
+    {
+      "nome": "Distúrbios Neuromusculares",
+      "codigo": "",
+      "nivel": [
+        "Mestrado",
+        "Doutorado"
+      ],
+      "tipo": "Optativa",
+      "carga_horaria": 180,
+      "creditos": 12,
+      "responsaveis": "",
+      "ementa": ""
+    },
+    {
+      "nome": "Didática do Ensino Superior",
+      "codigo": "",
+      "nivel": [
+        "Mestrado"
+      ],
+      "tipo": "Obrigatória",
+      "carga_horaria": 16,
+      "creditos": 1,
+      "responsaveis": "",
+      "ementa": ""
+    },
+    {
+      "nome": "Ética em Pesquisa",
+      "codigo": "",
+      "nivel": [
+        "Mestrado"
+      ],
+      "tipo": "Obrigatória",
+      "carga_horaria": 16,
+      "creditos": 1,
+      "responsaveis": "",
+      "ementa": ""
+    },
+    {
+      "nome": "Escalas de Mensuração",
+      "codigo": "",
+      "nivel": [
+        "Mestrado",
+        "Doutorado"
+      ],
+      "tipo": "Optativa",
+      "carga_horaria": 180,
+      "creditos": 12,
+      "responsaveis": "",
+      "ementa": ""
+    },
+    {
+      "nome": "Introdução às Neurociências I",
+      "codigo": "",
+      "nivel": [
+        "Mestrado"
+      ],
+      "tipo": "Obrigatória",
+      "carga_horaria": 45,
+      "creditos": 3,
+      "responsaveis": "",
+      "ementa": ""
+    },
+    {
+      "nome": "Introdução às Neurociências II",
+      "codigo": "",
+      "nivel": [
+        "Doutorado"
+      ],
+      "tipo": "Obrigatória",
+      "carga_horaria": 45,
+      "creditos": 3,
+      "responsaveis": "",
+      "ementa": ""
+    },
+    {
+      "nome": "Metodologia de Pesquisa Científica",
+      "codigo": "",
+      "nivel": [
+        "Mestrado"
+      ],
+      "tipo": "Obrigatória",
+      "carga_horaria": 30,
+      "creditos": 2,
+      "responsaveis": "",
+      "ementa": ""
+    },
+    {
+      "nome": "Neurologia Clínica",
+      "codigo": "",
+      "nivel": [
+        "Mestrado",
+        "Doutorado"
+      ],
+      "tipo": "Optativa",
+      "carga_horaria": 180,
+      "creditos": 12,
+      "responsaveis": "",
+      "ementa": ""
+    },
+    {
+      "nome": "Redação Científica",
+      "codigo": "",
+      "nivel": [
+        "Mestrado"
+      ],
+      "tipo": "Optativa",
+      "carga_horaria": 45,
+      "creditos": 3,
+      "responsaveis": "",
+      "ementa": ""
+    },
+    {
+      "nome": "Seminário de Pesquisa I",
+      "codigo": "",
+      "nivel": [
+        "Mestrado",
+        "Doutorado"
+      ],
+      "tipo": "Obrigatória",
+      "carga_horaria": 90,
+      "creditos": 6,
+      "responsaveis": "",
+      "ementa": ""
+    },
+    {
+      "nome": "Seminário de Pesquisa II",
+      "codigo": "",
+      "nivel": [
+        "Mestrado",
+        "Doutorado"
+      ],
+      "tipo": "Obrigatória",
+      "carga_horaria": 90,
+      "creditos": 6,
+      "responsaveis": "",
+      "ementa": ""
+    },
+    {
+      "nome": "Seminário de Pesquisa III",
+      "codigo": "",
+      "nivel": [
+        "Mestrado",
+        "Doutorado"
+      ],
+      "tipo": "Obrigatória",
+      "carga_horaria": 90,
+      "creditos": 6,
+      "responsaveis": "",
+      "ementa": ""
+    },
+    {
+      "nome": "Tópicos Especiais em Epidemiologia",
+      "codigo": "",
+      "nivel": [
+        "Mestrado"
+      ],
+      "tipo": "Obrigatória",
+      "carga_horaria": 30,
+      "creditos": 2,
+      "responsaveis": "",
+      "ementa": ""
+    },
+    {
+      "nome": "Dissertação",
+      "codigo": "",
+      "nivel": [
+        "Mestrado"
+      ],
+      "tipo": "Obrigatória",
+      "carga_horaria": 450,
+      "creditos": 30,
+      "responsaveis": "",
+      "ementa": ""
+    },
+    {
+      "nome": "Tese",
+      "codigo": "",
+      "nivel": [
+        "Doutorado"
+      ],
+      "tipo": "Obrigatória",
+      "carga_horaria": 900,
+      "creditos": 60,
+      "responsaveis": "",
+      "ementa": ""
+    }
+  ],
+  "en": {
+    "introducao": ""
+  },
+  "es": {
+    "introducao": ""
+  }
+}

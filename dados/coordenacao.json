@@ -1,0 +1,38 @@
+{
+  "lide": "Coordenação 2024–2028 e contato da secretaria.",
+  "texto": "Dúvidas sobre matrícula, prazos, documentos, bancas e defesas podem ser enviadas à secretaria pelo e-mail do programa.",
+  "membros": [
+    {
+      "nome": "Camila Castelo Branco Pupe",
+      "funcao": "Coordenadora",
+      "periodo": "2024–2028",
+      "lattes": "http://lattes.cnpq.br/8101968702535463",
+      "email": "",
+      "foto": ""
+    },
+    {
+      "nome": "Marcus André Acioly de Sousa",
+      "funcao": "Vice-coordenador",
+      "periodo": "2024–2028",
+      "lattes": "http://lattes.cnpq.br/2597262972255276",
+      "email": "",
+      "foto": ""
+    },
+    {
+      "nome": "Leonardo Bustamante Santa Rosa",
+      "funcao": "Secretário",
+      "periodo": "2024–2028",
+      "lattes": "http://lattes.cnpq.br/8842179817904352",
+      "email": "mpn.cmm@id.uff.br",
+      "foto": ""
+    }
+  ],
+  "en": {
+    "lide": "2024–2028 coordination and program office contact.",
+    "texto": "Questions about enrollment, deadlines, documents, examination committees and defenses can be sent to the program office by e-mail."
+  },
+  "es": {
+    "lide": "Coordinación 2024–2028 y contacto de la secretaría.",
+    "texto": "Las dudas sobre matrícula, plazos, documentos, tribunales y defensas pueden enviarse a la secretaría por el correo del programa."
+  }
+}

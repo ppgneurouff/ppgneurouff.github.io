@@ -1,0 +1,105 @@
+{
+  "nome": "Programa de Pós-Graduação em Neurologia e Neurociências",
+  "nome_curto": "Neurologia e Neurociências",
+  "instituicao": "Universidade Federal Fluminense",
+  "instituicao_link": "https://www.uff.br/",
+  "unidade": "Faculdade de Medicina",
+  "unidade_link": "https://www.medicina.uff.br/",
+  "chamada": "Pós-graduação stricto sensu da Universidade Federal Fluminense, em Niterói. Mestrado acadêmico com pesquisa que vai do laboratório ao ambulatório do Hospital Universitário Antônio Pedro.",
+  "imagem_destaque": "",
+  "imagem_destaque_descricao": "",
+  "logo": "/midia/logo-ppg.png",
+  "vlibras": true,
+  "aviso": {
+    "mostrar": true,
+    "situacao": "Encerrado",
+    "texto": "As inscrições da seleção de 2026 estão encerradas. O próximo edital será publicado aqui e nas redes sociais do programa.",
+    "link_texto": "Ver o último edital",
+    "link": "/editais/",
+    "en": {
+      "texto": "Applications for the 2026 admission process are closed. The next call will be published here and on the program's social media.",
+      "link_texto": "See the latest call"
+    },
+    "es": {
+      "texto": "Las inscripciones de la selección de 2026 están cerradas. La próxima convocatoria se publicará aquí y en las redes sociales del programa.",
+      "link_texto": "Ver la última convocatoria"
+    }
+  },
+  "contato": {
+    "email": "mpn.cmm@id.uff.br",
+    "telefone": "",
+    "horario": "",
+    "endereco": "Faculdade de Medicina da UFF\nRua Ataíde Parreiras, 100, 5º andar, sala 3\nFátima, Niterói (RJ), CEP 24070-090",
+    "latitude": "-22.8956413",
+    "longitude": "-43.1114278",
+    "introducao": "",
+    "en": {
+      "horario": "",
+      "introducao": ""
+    },
+    "es": {
+      "horario": "",
+      "introducao": ""
+    }
+  },
+  "redes": {
+    "instagram": "https://www.instagram.com/ppgneurologiauff/",
+    "facebook": "https://www.facebook.com/ppgneurologia.uff.5",
+    "linkedin": "https://www.linkedin.com/company/ppg-neurologia-e-neuroci%C3%AAncias-uff/",
+    "youtube": "https://www.youtube.com/@ppgneurologiaeneurocienciasuff"
+  },
+  "links_uteis": [
+    {
+      "titulo": "Universidade Federal Fluminense",
+      "link": "https://www.uff.br/",
+      "en": {
+        "titulo": ""
+      },
+      "es": {
+        "titulo": ""
+      }
+    },
+    {
+      "titulo": "Faculdade de Medicina da UFF",
+      "link": "https://www.medicina.uff.br/",
+      "en": {
+        "titulo": "UFF School of Medicine"
+      },
+      "es": {
+        "titulo": "Facultad de Medicina de la UFF"
+      }
+    },
+    {
+      "titulo": "Teses e dissertações (Repositório Institucional da UFF)",
+      "link": "https://app.uff.br/riuff/",
+      "en": {
+        "titulo": "Theses and dissertations (UFF Institutional Repository)"
+      },
+      "es": {
+        "titulo": "Tesis y disertaciones (Repositorio Institucional de la UFF)"
+      }
+    },
+    {
+      "titulo": "Portal de Periódicos da CAPES",
+      "link": "https://www.periodicos.capes.gov.br/",
+      "en": {
+        "titulo": "CAPES Journals Portal"
+      },
+      "es": {
+        "titulo": "Portal de Periódicos de la CAPES"
+      }
+    }
+  ],
+  "en": {
+    "nome_curto": "Neurology and Neuroscience",
+    "unidade": "School of Medicine",
+    "chamada": "Graduate program at the Universidade Federal Fluminense in Niterói, Brazil. An academic master's program with research that runs from the laboratory to the outpatient clinics of Antônio Pedro University Hospital.",
+    "imagem_destaque_descricao": ""
+  },
+  "es": {
+    "nome_curto": "Neurología y Neurociencias",
+    "unidade": "Facultad de Medicina",
+    "chamada": "Posgrado stricto sensu de la Universidade Federal Fluminense, en Niterói (Brasil). Maestría académica con investigación que va del laboratorio al consultorio del Hospital Universitario Antônio Pedro.",
+    "imagem_destaque_descricao": ""
+  }
+}

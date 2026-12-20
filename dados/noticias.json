@@ -1,0 +1,21 @@
+{
+  "introducao": "",
+  "noticias": [
+    {
+      "titulo": "O programa tem um novo site",
+      "data": "2026-12-20",
+      "resumo": "Edital, cronograma, docentes e documentos agora ficam a no máximo dois cliques da página inicial, e a busca encontra professores, disciplinas e datas pelo nome.",
+      "corpo": "O site do Programa de Pós-Graduação em Neurologia e Neurociências foi refeito para facilitar a vida de quem procura informações sobre o programa.\n\nAlgumas novidades:\n\n- a página de [Seleção](/editais/) reúne o edital, os modelos de documentos, a taxa de inscrição, as datas e um passo a passo;\n- a lista de [docentes](/docentes/) pode ser filtrada por linha de pesquisa e traz e-mail e currículo Lattes de cada professor;\n- as datas do [cronograma](/cronograma/) podem ser adicionadas ao Google Agenda ou baixadas para o celular;\n- a busca, no alto de todas as páginas, encontra docentes, disciplinas, documentos, datas e egressos.\n\nEncontrou alguma informação desatualizada? Escreva para mpn.cmm@id.uff.br.",
+      "imagem": "",
+      "imagem_descricao": "",
+      "link": "",
+      "link_texto": ""
+    }
+  ],
+  "en": {
+    "introducao": ""
+  },
+  "es": {
+    "introducao": ""
+  }
+}

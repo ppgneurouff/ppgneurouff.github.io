@@ -1,0 +1,125 @@
+{
+  "introducao": "Resumo dos principais direitos e deveres de discentes e docentes, de acordo com o Regimento Interno do programa.",
+  "observacao": "Este resumo não substitui o [Regimento Interno](https://drive.google.com/file/d/1PEofcbR0vPOltcvqGKitLbY8pubMpFL8/view?usp=sharing). Em caso de dúvida, vale o texto do regimento.",
+  "discentes": [
+    {
+      "titulo": "Quem é discente",
+      "itens": [
+        "É discente quem está matriculado no mestrado ou no doutorado do programa para cursar disciplinas, fazer pesquisa e obter o título."
+      ]
+    },
+    {
+      "titulo": "Atribuições e requisitos acadêmicos",
+      "itens": [
+        "Cursar as disciplinas obrigatórias e optativas exigidas.",
+        "Apresentar, defender e ter aprovada a dissertação (mestrado) ou a tese (doutorado).",
+        "Desenvolver pesquisa original sob a supervisão do orientador.",
+        "Manter comunicação constante com o orientador.",
+        "Cumprir os prazos definidos pelo programa e pela universidade."
+      ]
+    },
+    {
+      "titulo": "Direitos",
+      "itens": [
+        "Participar das atividades acadêmicas, científicas e culturais do programa.",
+        "Receber orientação contínua.",
+        "Usar as instalações e os recursos da instituição.",
+        "Apresentar trabalhos em eventos acadêmicos e científicos.",
+        "Acompanhar a própria situação de matrícula e de avaliação."
+      ]
+    },
+    {
+      "titulo": "Deveres",
+      "itens": [
+        "Cumprir as normas e as exigências acadêmicas do programa.",
+        "Agir com ética, responsabilidade e compromisso.",
+        "Manter contato regular com o orientador sobre o andamento do trabalho.",
+        "Respeitar os prazos de entrega de documentos, relatórios e defesa.",
+        "Participar das avaliações institucionais definidas pelo Colegiado."
+      ]
+    },
+    {
+      "titulo": "Orientação acadêmica",
+      "itens": [
+        "Cada discente tem um orientador da sua área de pesquisa.",
+        "O orientador acompanha todas as etapas da pesquisa e da formação.",
+        "Pode haver coorientador, por indicação do orientador e com aprovação do Colegiado."
+      ]
+    }
+  ],
+  "docentes": [
+    {
+      "titulo": "Composição e requisitos",
+      "itens": [
+        "Os docentes são indicados pelo Colegiado para credenciamento junto à Pró-Reitoria de Pesquisa, Pós-Graduação e Inovação.",
+        "O credenciamento é temporário, pelo período definido pelo Colegiado.",
+        "Requisitos: doutorado, produção científica contínua, busca ativa de financiamento e contribuição para o funcionamento acadêmico do programa."
+      ]
+    },
+    {
+      "titulo": "Responsabilidades gerais",
+      "itens": [
+        "Manter o currículo Lattes atualizado.",
+        "Enviar à secretaria os comprovantes de produção científica.",
+        "Atuar em ensino, pesquisa, orientação e gestão acadêmica.",
+        "Informar a secretaria sobre suas atividades acadêmicas e científicas.",
+        "Citar o programa em todas as publicações.",
+        "Participar de comissões e disciplinas quando necessário."
+      ]
+    },
+    {
+      "titulo": "Avaliação e recredenciamento",
+      "itens": [
+        "A produção científica é avaliada todo ano.",
+        "O recredenciamento ocorre a cada dois anos.",
+        "Docentes mães têm dois anos a mais no período de avaliação para cada licença-maternidade.",
+        "O descumprimento das diretrizes pode levar ao descredenciamento."
+      ]
+    },
+    {
+      "titulo": "Critérios para docentes permanentes",
+      "itens": [
+        "Ao menos um orientando por ano, no mestrado ou no doutorado.",
+        "Currículo Lattes atualizado, com no máximo seis meses de atraso.",
+        "FWCI acima de 1.",
+        "Presença em pelo menos 50% das reuniões do Colegiado.",
+        "Mínimo de 250 pontos Qualis em artigos.",
+        "Atuação na captação de recursos, na internacionalização e na divulgação científica."
+      ]
+    },
+    {
+      "titulo": "Critérios para docentes colaboradores",
+      "itens": [
+        "Ao menos um coorientando por ano.",
+        "FWCI igual ou maior que 1.",
+        "Currículo e plataformas do programa atualizados.",
+        "Participação em reuniões e comissões.",
+        "Submissão de projetos a editais de fomento, como os do CNPq e da FAPERJ."
+      ]
+    },
+    {
+      "titulo": "Outras categorias",
+      "itens": [
+        "Participantes externos: pesquisadores que colaboram em atividades específicas, com aprovação do Colegiado.",
+        "Professores externos: contribuem para a produção acadêmica em parceria com docentes permanentes, mesmo fora dos critérios da CAPES."
+      ]
+    },
+    {
+      "titulo": "Atribuições do orientador e do coorientador",
+      "itens": [
+        "Elaborar e acompanhar o plano de atividades do discente.",
+        "Solicitar exame de qualificação, defesa e composição de bancas.",
+        "Ajudar no desenvolvimento do projeto de pesquisa e acompanhar o desempenho do discente.",
+        "Cada docente pode orientar até cinco discentes ao mesmo tempo, salvo decisão diferente do Colegiado."
+      ]
+    }
+  ],
+  "en": {
+    "introducao": "Summary of the main rights and duties of students and faculty, according to the program's bylaws.",
+    "observacao": "This summary does not replace the [program bylaws](https://drive.google.com/file/d/1PEofcbR0vPOltcvqGKitLbY8pubMpFL8/view?usp=sharing). If in doubt, the text of the bylaws prevails."
+  },
+  "es": {
+    "introducao": "Resumen de los principales derechos y deberes de estudiantes y docentes, de acuerdo con el Reglamento Interno del programa.",
+    "observacao": "Este resumen no reemplaza el [Reglamento Interno](https://drive.google.com/file/d/1PEofcbR0vPOltcvqGKitLbY8pubMpFL8/view?usp=sharing). En caso de duda, vale el texto del reglamento."
+  }
+}

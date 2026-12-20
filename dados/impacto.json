@@ -1,0 +1,356 @@
+{
+  "lide": "Como a pesquisa do programa chega aos pacientes, ao SUS, às escolas e ao público.",
+  "introducao": "Muitas perguntas do programa nascem nos ambulatórios do Hospital Universitário Antônio Pedro e voltam para eles como critérios de diagnóstico, registros de pacientes e protocolos. Outras saem da universidade e chegam a escolas e ao público, em linguagem acessível. Estes são alguns desses casos.",
+  "casos": [
+    {
+      "titulo": "Microscopia confocal de córnea para o diagnóstico precoce de neuropatias",
+      "dimensao": "Diagnóstico e tratamento",
+      "situacao": "Em andamento",
+      "desde": "2022",
+      "resumo": "Um exame rápido e não invasivo dos nervos da córnea para reconhecer cedo a neuropatia da amiloidose hereditária por transtirretina.",
+      "porque": "Na amiloidose hereditária por transtirretina, identificar cedo a polineuropatia permite começar o tratamento imediatamente. Medir a perda de fibras nervosas ao longo do tempo também mostra se a doença está progredindo e se o tratamento funciona.",
+      "acao": "O grupo avalia a microscopia confocal de córnea, exame não invasivo que mostra as pequenas fibras nervosas da córnea, como ferramenta de diagnóstico precoce e de acompanhamento. Os pacientes, com diagnóstico molecular confirmado, são comparados aos valores de referência da população brasileira que o próprio grupo publicou em 2016.",
+      "efeitos": "Um método rápido para diagnosticar mais cedo e acompanhar a resposta ao tratamento. O grupo já mostrou, em pacientes com neuropatia diabética, que o exame é rápido, não invasivo e reprodutível para diagnóstico, estadiamento e acompanhamento. Um comentário editorial sobre esse estudo destacou que foi o primeiro trabalho do Brasil e da América do Sul a mostrar que o exame identifica a lesão de pequenas fibras nervosas na neuropatia diabética.",
+      "equipe": "Camila Castelo Branco Pupe (coordenação) e Osvaldo José Moreira do Nascimento",
+      "parceiros": "NeuroUPC e Serviço de Neurologia do HUAP",
+      "imagem": "",
+      "imagem_descricao": "",
+      "destaque": true,
+      "evidencias": [
+        {
+          "titulo": "Microscopia confocal de córnea em pacientes com polineuropatia simétrica distal (Arquivos de Neuro-Psiquiatria, 2022)",
+          "link": "https://doi.org/10.1055/s-0042-1755231",
+          "en": {
+            "titulo": "Corneal confocal microscopy in patients with distal symmetric polyneuropathy (Arquivos de Neuro-Psiquiatria, 2022)"
+          },
+          "es": {
+            "titulo": "Microscopía confocal de córnea en pacientes con polineuropatía simétrica distal (Arquivos de Neuro-Psiquiatria, 2022)"
+          }
+        },
+        {
+          "titulo": "Valores de referência em brasileiros saudáveis (Arquivos de Neuro-Psiquiatria, 2016)",
+          "link": "https://doi.org/10.1590/0004-282X20150178",
+          "en": {
+            "titulo": "Reference values in healthy Brazilians (Arquivos de Neuro-Psiquiatria, 2016)"
+          },
+          "es": {
+            "titulo": "Valores de referencia en brasileños sanos (Arquivos de Neuro-Psiquiatria, 2016)"
+          }
+        },
+        {
+          "titulo": "Comentário editorial sobre o estudo de 2022",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9703882/",
+          "en": {
+            "titulo": "Editorial commentary on the 2022 study"
+          },
+          "es": {
+            "titulo": "Comentario editorial sobre el estudio de 2022"
+          }
+        }
+      ],
+      "en": {
+        "titulo": "Corneal confocal microscopy for the early diagnosis of neuropathies",
+        "resumo": "A quick, non-invasive scan of the corneal nerves to detect early the neuropathy of hereditary transthyretin amyloidosis.",
+        "porque": "In hereditary transthyretin amyloidosis, detecting polyneuropathy early allows treatment to start right away. Measuring nerve fiber loss over time also shows whether the disease is progressing and whether treatment is working.",
+        "acao": "The group is assessing corneal confocal microscopy, a non-invasive scan that shows the small nerve fibers of the cornea, as a tool for early diagnosis and follow-up. Patients with a confirmed molecular diagnosis are compared with the reference values for the Brazilian population that the group itself published in 2016.",
+        "efeitos": "A quick method to diagnose earlier and follow the response to treatment. In patients with diabetic neuropathy, the group has already shown that the scan is quick, non-invasive and reproducible for diagnosis, staging and follow-up. An editorial commentary on that study noted that it was the first work from Brazil and South America to show that the scan detects small nerve fiber damage in diabetic neuropathy.",
+        "equipe": "Camila Castelo Branco Pupe (lead) and Osvaldo José Moreira do Nascimento",
+        "parceiros": "NeuroUPC and the Neurology Service at HUAP",
+        "imagem_descricao": ""
+      },
+      "es": {
+        "titulo": "Microscopía confocal de córnea para el diagnóstico precoz de neuropatías",
+        "resumo": "Un examen rápido y no invasivo de los nervios de la córnea para reconocer temprano la neuropatía de la amiloidosis hereditaria por transtiretina.",
+        "porque": "En la amiloidosis hereditaria por transtiretina, identificar temprano la polineuropatía permite iniciar el tratamiento de inmediato. Medir la pérdida de fibras nerviosas a lo largo del tiempo también muestra si la enfermedad avanza y si el tratamiento funciona.",
+        "acao": "El grupo evalúa la microscopía confocal de córnea, examen no invasivo que muestra las pequeñas fibras nerviosas de la córnea, como herramienta de diagnóstico precoz y de seguimiento. Los pacientes, con diagnóstico molecular confirmado, se comparan con los valores de referencia de la población brasileña que el propio grupo publicó en 2016.",
+        "efeitos": "Un método rápido para diagnosticar antes y seguir la respuesta al tratamiento. El grupo ya mostró, en pacientes con neuropatía diabética, que el examen es rápido, no invasivo y reproducible para el diagnóstico, la estadificación y el seguimiento. Un comentario editorial sobre ese estudio destacó que fue el primer trabajo de Brasil y de América del Sur en mostrar que el examen identifica la lesión de pequeñas fibras nerviosas en la neuropatía diabética.",
+        "equipe": "Camila Castelo Branco Pupe (coordinación) y Osvaldo José Moreira do Nascimento",
+        "parceiros": "NeuroUPC y Servicio de Neurología del HUAP",
+        "imagem_descricao": ""
+      }
+    },
+    {
+      "titulo": "Novos critérios de diagnóstico da PDIC no ambulatório do HUAP",
+      "dimensao": "Diagnóstico e tratamento",
+      "situacao": "Em andamento",
+      "desde": "2023",
+      "resumo": "Aplicação dos critérios internacionais mais recentes de diagnóstico da PDIC aos pacientes do ambulatório de doenças neuromusculares.",
+      "porque": "A polirradiculoneuropatia desmielinizante inflamatória crônica (PDIC) é uma doença tratável dos nervos periféricos, mas tem apresentações variadas e é difícil de confirmar. Os critérios da European Academy of Neurology e da Peripheral Nerve Society (EAN/PNS) mudaram a forma de classificar os casos.",
+      "acao": "O estudo reavalia os pacientes acompanhados no ambulatório com os novos critérios, usando dados clínicos, de eletroneuromiografia e de exames complementares. Identifica quem muda de categoria diagnóstica, os casos que continuam incertos e o que isso altera na investigação e no tratamento.",
+      "efeitos": "Evidências sobre o uso dos critérios EAN/PNS num serviço universitário de referência, para padronizar a avaliação, revisar protocolos assistenciais e indicar com mais critério os tratamentos imunomoduladores.",
+      "equipe": "Camila Castelo Branco Pupe (coordenação) e Osvaldo José Moreira do Nascimento",
+      "parceiros": "Ambulatório de Doenças Neuromusculares do HUAP",
+      "imagem": "",
+      "imagem_descricao": "",
+      "destaque": false,
+      "evidencias": [],
+      "en": {
+        "titulo": "New diagnostic criteria for CIDP at the HUAP outpatient clinic",
+        "resumo": "Applying the latest international diagnostic criteria for CIDP to the patients of the neuromuscular disease clinic.",
+        "porque": "Chronic inflammatory demyelinating polyradiculoneuropathy (CIDP) is a treatable disease of the peripheral nerves, but it has varied presentations and is hard to confirm. The criteria of the European Academy of Neurology and the Peripheral Nerve Society (EAN/PNS) changed the way cases are classified.",
+        "acao": "The study reassesses the patients followed at the clinic with the new criteria, using clinical, electromyography and other test data. It identifies who changes diagnostic category, which cases remain uncertain, and what this changes in the workup and in treatment.",
+        "efeitos": "Evidence on the use of the EAN/PNS criteria in a university referral service, to standardize assessment, revise care protocols and make more careful use of immunomodulatory treatments.",
+        "equipe": "Camila Castelo Branco Pupe (lead) and Osvaldo José Moreira do Nascimento",
+        "parceiros": "Neuromuscular Disease Clinic at HUAP",
+        "imagem_descricao": ""
+      },
+      "es": {
+        "titulo": "Nuevos criterios diagnósticos de la PDIC en el consultorio del HUAP",
+        "resumo": "Aplicación de los criterios internacionales más recientes de diagnóstico de la PDIC a los pacientes del consultorio de enfermedades neuromusculares.",
+        "porque": "La polirradiculoneuropatía desmielinizante inflamatoria crónica (PDIC) es una enfermedad tratable de los nervios periféricos, pero tiene presentaciones variadas y es difícil de confirmar. Los criterios de la European Academy of Neurology y de la Peripheral Nerve Society (EAN/PNS) cambiaron la forma de clasificar los casos.",
+        "acao": "El estudio reevalúa a los pacientes seguidos en el consultorio con los nuevos criterios, usando datos clínicos, de electromiografía y de exámenes complementarios. Identifica quién cambia de categoría diagnóstica, qué casos siguen inciertos y qué cambia eso en la investigación y en el tratamiento.",
+        "efeitos": "Evidencias sobre el uso de los criterios EAN/PNS en un servicio universitario de referencia, para estandarizar la evaluación, revisar protocolos asistenciales e indicar con más criterio los tratamientos inmunomoduladores.",
+        "equipe": "Camila Castelo Branco Pupe (coordinación) y Osvaldo José Moreira do Nascimento",
+        "parceiros": "Consultorio de Enfermedades Neuromusculares del HUAP",
+        "imagem_descricao": ""
+      }
+    },
+    {
+      "titulo": "Registro de doenças neuromusculares com inteligência artificial (NeuroMusk)",
+      "dimensao": "Inovação e tecnologia",
+      "situacao": "Em andamento",
+      "desde": "2026",
+      "resumo": "Uma plataforma que organiza os dados de prontuário do HUAP num registro de doenças neuromusculares, com proteção de dados desde a origem.",
+      "porque": "As doenças neuromusculares são, em grande parte, doenças raras, com impacto clínico, social e econômico para pacientes, famílias e o sistema público de saúde. Há poucos dados epidemiológicos atualizados sobre elas no Brasil e na América Latina.",
+      "acao": "O NeuroMusk estrutura com inteligência artificial os dados dos prontuários eletrônicos do HUAP (sistema AGHU) para estimar a prevalência dessas doenças e identificar desigualdades regionais na Região Metropolitana II do Rio de Janeiro. Os dados são pseudonimizados na origem, processados num servidor da UFF sem acesso à internet e padronizados no modelo internacional OMOP-CDM, com vocabulários como CID-10, CID-11, ORPHA e SNOMED CT. O portal na web serve só para visualização e não armazena dados clínicos.",
+      "efeitos": "Saber quantas pessoas têm essas doenças e onde vivem é o primeiro passo para planejar o cuidado na região. O modelo de dados internacional permite comparar o registro com bases de outros centros.",
+      "equipe": "Camila Castelo Branco Pupe (coordenação) e Osvaldo José Moreira do Nascimento",
+      "parceiros": "Hospital Universitário Antônio Pedro (HUAP/Ebserh)",
+      "imagem": "",
+      "imagem_descricao": "",
+      "destaque": true,
+      "evidencias": [],
+      "en": {
+        "titulo": "A neuromuscular disease registry built with artificial intelligence (NeuroMusk)",
+        "resumo": "A platform that turns HUAP medical record data into a neuromuscular disease registry, with data protection built in from the source.",
+        "porque": "Neuromuscular diseases are mostly rare diseases, with clinical, social and economic impact on patients, families and the public health system. There is little up-to-date epidemiological data on them in Brazil and Latin America.",
+        "acao": "NeuroMusk uses artificial intelligence to structure data from HUAP's electronic medical records (the AGHU system), in order to estimate the prevalence of these diseases and identify regional inequalities in the Metropolitan Region II of Rio de Janeiro state. Data are pseudonymized at the source, processed on a UFF server with no internet access and standardized in the international OMOP-CDM model, with vocabularies such as ICD-10, ICD-11, ORPHA and SNOMED CT. The web portal is used only for viewing and stores no clinical data.",
+        "efeitos": "Knowing how many people have these diseases and where they live is the first step to planning care in the region. The international data model makes it possible to compare the registry with databases from other centers.",
+        "equipe": "Camila Castelo Branco Pupe (lead) and Osvaldo José Moreira do Nascimento",
+        "parceiros": "Antônio Pedro University Hospital (HUAP/Ebserh)",
+        "imagem_descricao": ""
+      },
+      "es": {
+        "titulo": "Registro de enfermedades neuromusculares con inteligencia artificial (NeuroMusk)",
+        "resumo": "Una plataforma que organiza los datos de las historias clínicas del HUAP en un registro de enfermedades neuromusculares, con protección de datos desde el origen.",
+        "porque": "Las enfermedades neuromusculares son, en gran parte, enfermedades raras, con impacto clínico, social y económico para pacientes, familias y el sistema público de salud. Hay pocos datos epidemiológicos actualizados sobre ellas en Brasil y en América Latina.",
+        "acao": "NeuroMusk estructura con inteligencia artificial los datos de las historias clínicas electrónicas del HUAP (sistema AGHU) para estimar la prevalencia de estas enfermedades e identificar desigualdades regionales en la Región Metropolitana II del estado de Río de Janeiro. Los datos se seudonimizan en el origen, se procesan en un servidor de la UFF sin acceso a internet y se estandarizan en el modelo internacional OMOP-CDM, con vocabularios como CIE-10, CIE-11, ORPHA y SNOMED CT. El portal web sirve solo para visualización y no almacena datos clínicos.",
+        "efeitos": "Saber cuántas personas tienen estas enfermedades y dónde viven es el primer paso para planificar la atención en la región. El modelo de datos internacional permite comparar el registro con bases de otros centros.",
+        "equipe": "Camila Castelo Branco Pupe (coordinación) y Osvaldo José Moreira do Nascimento",
+        "parceiros": "Hospital Universitario Antônio Pedro (HUAP/Ebserh)",
+        "imagem_descricao": ""
+      }
+    },
+    {
+      "titulo": "Coortes de pessoas que vivem com HTLV-1 e HTLV-2",
+      "dimensao": "Saúde pública e SUS",
+      "situacao": "Em andamento",
+      "desde": "2010",
+      "resumo": "Acompanhamento de longo prazo de pessoas com HTLV-1 e HTLV-2 no Rio de Janeiro, para reconhecer mais cedo as manifestações neurológicas da infecção.",
+      "porque": "Além da mielopatia associada ao HTLV-1 (HAM/TSP), a infecção pode causar outras alterações neurológicas, que costumam passar despercebidas fora dos serviços especializados.",
+      "acao": "Desde 2010, uma coorte acompanha pessoas infectadas pelos HTLV-1 e HTLV-2 na cidade do Rio de Janeiro, com avaliação de alterações motoras, sensitivas e autonômicas. O estudo estima quantos casos novos surgem, compara os dois tipos de vírus e procura fatores ligados ao aparecimento e à piora dos sintomas. Desde 2024, uma coorte aberta acompanha também os pacientes dos ambulatórios de HTLV do Instituto Nacional de Infectologia Evandro Chagas, da Fiocruz.",
+      "efeitos": "Conhecer a história natural dessas manifestações ajuda a reconhecê-las mais cedo, a organizar o acompanhamento dos pacientes e a formar profissionais em neuroinfecções.",
+      "equipe": "Abelardo de Queiroz Campos Araújo (coordenação)",
+      "parceiros": "Instituto Nacional de Infectologia Evandro Chagas (INI/Fiocruz)",
+      "imagem": "",
+      "imagem_descricao": "",
+      "destaque": false,
+      "evidencias": [],
+      "en": {
+        "titulo": "Cohorts of people living with HTLV-1 and HTLV-2",
+        "resumo": "Long-term follow-up of people with HTLV-1 and HTLV-2 in Rio de Janeiro, to recognize the neurological manifestations of the infection earlier.",
+        "porque": "Besides HTLV-1-associated myelopathy (HAM/TSP), the infection can cause other neurological disorders, which often go unnoticed outside specialized services.",
+        "acao": "Since 2010, a cohort has followed people infected with HTLV-1 and HTLV-2 in the city of Rio de Janeiro, assessing motor, sensory and autonomic changes. The study estimates how many new cases arise, compares the two types of virus and looks for factors linked to the onset and worsening of symptoms. Since 2024, an open cohort has also followed the patients of the HTLV clinics at the Evandro Chagas National Institute of Infectious Diseases, part of Fiocruz.",
+        "efeitos": "Understanding the natural history of these manifestations helps recognize them earlier, organize patient follow-up and train professionals in neuroinfections.",
+        "equipe": "Abelardo de Queiroz Campos Araújo (lead)",
+        "parceiros": "Evandro Chagas National Institute of Infectious Diseases (INI/Fiocruz)",
+        "imagem_descricao": ""
+      },
+      "es": {
+        "titulo": "Cohortes de personas que viven con HTLV-1 y HTLV-2",
+        "resumo": "Seguimiento a largo plazo de personas con HTLV-1 y HTLV-2 en Río de Janeiro, para reconocer más temprano las manifestaciones neurológicas de la infección.",
+        "porque": "Además de la mielopatía asociada al HTLV-1 (HAM/TSP), la infección puede causar otras alteraciones neurológicas, que suelen pasar desapercibidas fuera de los servicios especializados.",
+        "acao": "Desde 2010, una cohorte sigue a personas infectadas por los HTLV-1 y HTLV-2 en la ciudad de Río de Janeiro, con evaluación de alteraciones motoras, sensitivas y autonómicas. El estudio estima cuántos casos nuevos surgen, compara los dos tipos de virus y busca factores relacionados con la aparición y el empeoramiento de los síntomas. Desde 2024, una cohorte abierta sigue también a los pacientes de los consultorios de HTLV del Instituto Nacional de Infectología Evandro Chagas, de la Fiocruz.",
+        "efeitos": "Conocer la historia natural de estas manifestaciones ayuda a reconocerlas antes, a organizar el seguimiento de los pacientes y a formar profesionales en neuroinfecciones.",
+        "equipe": "Abelardo de Queiroz Campos Araújo (coordinación)",
+        "parceiros": "Instituto Nacional de Infectología Evandro Chagas (INI/Fiocruz)",
+        "imagem_descricao": ""
+      }
+    },
+    {
+      "titulo": "Experiência brasileira com terapias anti-amiloide na doença de Alzheimer",
+      "dimensao": "Diagnóstico e tratamento",
+      "situacao": "Em andamento",
+      "desde": "2026",
+      "resumo": "Estudo da evolução e da segurança de pacientes tratados no Brasil com as novas terapias anti-amiloide.",
+      "porque": "As terapias anti-amiloide são uma nova opção para pessoas com comprometimento cognitivo leve ou demência leve causados pela doença de Alzheimer. Elas exigem seleção cuidadosa e acompanhamento por imagem, por causa de efeitos adversos conhecidos como ARIA, e ainda há pouca informação sobre o uso no Brasil.",
+      "acao": "O estudo acompanha a evolução cognitiva e funcional dos pacientes tratados, os exames de neuroimagem e os eventos adversos, como edema e micro-hemorragias, e o que eles significam para a continuidade do tratamento.",
+      "efeitos": "Evidências para melhorar a seleção de pacientes, o monitoramento clínico e radiológico e os protocolos de segurança, de acordo com a realidade da população e dos serviços brasileiros.",
+      "equipe": "Raquel Quimas Molina (coordenação) e Gabriel Rodríguez de Freitas",
+      "parceiros": "",
+      "imagem": "",
+      "imagem_descricao": "",
+      "destaque": false,
+      "evidencias": [],
+      "en": {
+        "titulo": "Brazilian experience with anti-amyloid therapies in Alzheimer's disease",
+        "resumo": "A study of the outcomes and safety of patients treated in Brazil with the new anti-amyloid therapies.",
+        "porque": "Anti-amyloid therapies are a new option for people with mild cognitive impairment or mild dementia due to Alzheimer's disease. They require careful patient selection and imaging follow-up, because of adverse effects known as ARIA, and there is still little information on their use in Brazil.",
+        "acao": "The study follows the cognitive and functional course of treated patients, their neuroimaging and adverse events, such as edema and microhemorrhages, and what these mean for continuing treatment.",
+        "efeitos": "Evidence to improve patient selection, clinical and imaging monitoring and safety protocols, suited to the Brazilian population and health services.",
+        "equipe": "Raquel Quimas Molina (lead) and Gabriel Rodríguez de Freitas",
+        "parceiros": "",
+        "imagem_descricao": ""
+      },
+      "es": {
+        "titulo": "Experiencia brasileña con terapias antiamiloides en la enfermedad de Alzheimer",
+        "resumo": "Estudio de la evolución y de la seguridad de pacientes tratados en Brasil con las nuevas terapias antiamiloides.",
+        "porque": "Las terapias antiamiloides son una nueva opción para personas con deterioro cognitivo leve o demencia leve causados por la enfermedad de Alzheimer. Exigen una selección cuidadosa y seguimiento por imagen, por efectos adversos conocidos como ARIA, y todavía hay poca información sobre su uso en Brasil.",
+        "acao": "El estudio sigue la evolución cognitiva y funcional de los pacientes tratados, los exámenes de neuroimagen y los eventos adversos, como edema y microhemorragias, y lo que significan para la continuidad del tratamiento.",
+        "efeitos": "Evidencias para mejorar la selección de pacientes, el monitoreo clínico y radiológico y los protocolos de seguridad, de acuerdo con la realidad de la población y de los servicios brasileños.",
+        "equipe": "Raquel Quimas Molina (coordinación) y Gabriel Rodríguez de Freitas",
+        "parceiros": "",
+        "imagem_descricao": ""
+      }
+    },
+    {
+      "titulo": "O custo da distrofia muscular de Duchenne para as famílias brasileiras",
+      "dimensao": "Saúde pública e SUS",
+      "situacao": "",
+      "desde": "2022",
+      "resumo": "Estudo multicêntrico que mediu quanto a distrofia muscular de Duchenne custa às famílias e à sociedade no Brasil.",
+      "porque": "A distrofia muscular de Duchenne é uma doença genética rara e progressiva que leva à perda da marcha ainda na infância. O peso econômico da doença para as famílias e para o sistema de saúde era pouco medido no país.",
+      "acao": "Pesquisa de carga da doença com centros de vários estados, da qual o programa participa. Médicos registraram dados clínicos e de uso de recursos de saúde dos pacientes, e o estudo calculou os custos médicos diretos, os custos não médicos e os custos indiretos.",
+      "efeitos": "Os custos não médicos, puxados pelo cuidado informal prestado pela família, foram muito maiores que os custos médicos diretos, e a maior parte dos custos indiretos veio de cuidadores que deixaram de trabalhar. Esses números podem orientar políticas de apoio às famílias e a avaliação de novas terapias.",
+      "equipe": "Alexandre Ribeiro Fernandes, com pesquisadores de outras instituições",
+      "parceiros": "Centros de São Paulo, Paraná, Minas Gerais, Bahia e Rio de Janeiro",
+      "imagem": "",
+      "imagem_descricao": "",
+      "destaque": false,
+      "evidencias": [
+        {
+          "titulo": "The Societal Cost of Duchenne Muscular Dystrophy in Brazil: A Burden of Illness Study (Value in Health, 2024)",
+          "link": "https://www.ispor.org/publications/journals/value-in-health/abstract/Volume-27--Supplemental-Issue-12S/EE618-The-Societal-Cost-of-Duchenne-Muscular-Dystrophy-in-Brazil--A-Burden-of-Illness-Study",
+          "en": {
+            "titulo": "The Societal Cost of Duchenne Muscular Dystrophy in Brazil: A Burden of Illness Study (Value in Health, 2024)"
+          },
+          "es": {
+            "titulo": "The Societal Cost of Duchenne Muscular Dystrophy in Brazil: A Burden of Illness Study (Value in Health, 2024)"
+          }
+        }
+      ],
+      "en": {
+        "titulo": "The cost of Duchenne muscular dystrophy for Brazilian families",
+        "resumo": "A multicenter study that measured how much Duchenne muscular dystrophy costs families and society in Brazil.",
+        "porque": "Duchenne muscular dystrophy is a rare, progressive genetic disease that leads to loss of walking ability in childhood. Its economic burden on families and on the health system had been little measured in Brazil.",
+        "acao": "A burden-of-illness study with centers in several Brazilian states, in which the program takes part. Physicians recorded clinical and health-resource use data for their patients, and the study calculated direct medical, direct non-medical and indirect costs.",
+        "efeitos": "Non-medical costs, driven by informal care provided by the family, were much higher than direct medical costs, and most indirect costs came from caregivers who stopped working. These figures can inform policies to support families and the assessment of new therapies.",
+        "equipe": "Alexandre Ribeiro Fernandes, with researchers from other institutions",
+        "parceiros": "Centers in São Paulo, Paraná, Minas Gerais, Bahia and Rio de Janeiro",
+        "imagem_descricao": ""
+      },
+      "es": {
+        "titulo": "El costo de la distrofia muscular de Duchenne para las familias brasileñas",
+        "resumo": "Estudio multicéntrico que midió cuánto cuesta la distrofia muscular de Duchenne a las familias y a la sociedad en Brasil.",
+        "porque": "La distrofia muscular de Duchenne es una enfermedad genética rara y progresiva que lleva a la pérdida de la marcha en la infancia. Su peso económico para las familias y para el sistema de salud se había medido poco en el país.",
+        "acao": "Investigación de carga de la enfermedad con centros de varios estados, de la que participa el programa. Los médicos registraron datos clínicos y de uso de recursos de salud de sus pacientes, y el estudio calculó los costos médicos directos, los costos no médicos y los costos indirectos.",
+        "efeitos": "Los costos no médicos, impulsados por el cuidado informal que presta la familia, fueron mucho mayores que los costos médicos directos, y la mayor parte de los costos indirectos vino de cuidadores que dejaron de trabajar. Estas cifras pueden orientar políticas de apoyo a las familias y la evaluación de nuevas terapias.",
+        "equipe": "Alexandre Ribeiro Fernandes, con investigadores de otras instituciones",
+        "parceiros": "Centros de São Paulo, Paraná, Minas Gerais, Bahía y Río de Janeiro",
+        "imagem_descricao": ""
+      }
+    },
+    {
+      "titulo": "Neurociências na Escola",
+      "dimensao": "Educação e divulgação",
+      "situacao": "Em andamento",
+      "desde": "2025",
+      "resumo": "Pós-graduandos levam a escolas públicas do Rio de Janeiro atividades sobre o cérebro, a aprendizagem e a neurodiversidade.",
+      "porque": "Aproximar a pesquisa sobre o cérebro da educação básica, sobretudo das escolas públicas, e formar pós-graduandos capazes de comunicar ciência ao público.",
+      "acao": "Com supervisão de docentes, pós-graduandos planejam com as escolas parceiras aulas interativas, experimentos sensoriais, ilusões de óptica e dinâmicas de atenção, orientação espacial e empatia para alunos do ensino fundamental, além de atividades de formação continuada para professores. Os temas incluem aprendizagem, memória, atenção, emoções, sono, hábitos saudáveis e neurodiversidade, e os materiais didáticos são feitos para que outras escolas possam reutilizá-los.",
+      "efeitos": "O projeto acompanha o número de escolas, alunos, professores e pós-graduandos envolvidos e o que eles aprenderam. Espera ampliar o acesso ao conhecimento científico, estimular a curiosidade e o respeito à neurodiversidade e desenvolver nos pós-graduandos a comunicação pública da ciência.",
+      "equipe": "Camila Castelo Branco Pupe (coordenação), Alexandre Ribeiro Fernandes e pós-graduandos do programa",
+      "parceiros": "Escolas públicas municipais e estaduais do Rio de Janeiro",
+      "imagem": "",
+      "imagem_descricao": "",
+      "destaque": true,
+      "evidencias": [],
+      "en": {
+        "titulo": "Neuroscience at School",
+        "resumo": "Graduate students bring activities on the brain, learning and neurodiversity to public schools in Rio de Janeiro state.",
+        "porque": "To bring brain research closer to primary and secondary education, especially in public schools, and to train graduate students who can communicate science to the public.",
+        "acao": "Under faculty supervision, graduate students plan with partner schools interactive classes, sensory experiments, optical illusions and activities on attention, spatial orientation and empathy for elementary school pupils, as well as continuing education for teachers. Topics include learning, memory, attention, emotions, sleep, healthy habits and neurodiversity, and the teaching materials are designed so that other schools can reuse them.",
+        "efeitos": "The project tracks the number of schools, pupils, teachers and graduate students involved and what they learned. It aims to widen access to scientific knowledge, spark curiosity and respect for neurodiversity, and build public science communication skills in graduate students.",
+        "equipe": "Camila Castelo Branco Pupe (lead), Alexandre Ribeiro Fernandes and the program's graduate students",
+        "parceiros": "Municipal and state public schools in Rio de Janeiro",
+        "imagem_descricao": ""
+      },
+      "es": {
+        "titulo": "Neurociencias en la Escuela",
+        "resumo": "Estudiantes de posgrado llevan a escuelas públicas de Río de Janeiro actividades sobre el cerebro, el aprendizaje y la neurodiversidad.",
+        "porque": "Acercar la investigación sobre el cerebro a la educación básica, sobre todo a las escuelas públicas, y formar posgraduandos capaces de comunicar ciencia al público.",
+        "acao": "Con supervisión docente, estudiantes de posgrado planifican con las escuelas asociadas clases interactivas, experimentos sensoriales, ilusiones ópticas y dinámicas de atención, orientación espacial y empatía para alumnos de primaria, además de actividades de formación continua para profesores. Los temas incluyen aprendizaje, memoria, atención, emociones, sueño, hábitos saludables y neurodiversidad, y los materiales didácticos se preparan para que otras escuelas puedan reutilizarlos.",
+        "efeitos": "El proyecto registra el número de escuelas, alumnos, profesores y posgraduandos participantes y lo que aprendieron. Busca ampliar el acceso al conocimiento científico, estimular la curiosidad y el respeto a la neurodiversidad y desarrollar en los posgraduandos la comunicación pública de la ciencia.",
+        "equipe": "Camila Castelo Branco Pupe (coordinación), Alexandre Ribeiro Fernandes y estudiantes de posgrado del programa",
+        "parceiros": "Escuelas públicas municipales y estatales de Río de Janeiro",
+        "imagem_descricao": ""
+      }
+    },
+    {
+      "titulo": "NeuroUFF NeuroCast, o podcast do programa",
+      "dimensao": "Educação e divulgação",
+      "situacao": "Em andamento",
+      "desde": "2026",
+      "resumo": "Episódios gratuitos em áudio e vídeo sobre a história da neurologia na UFF e a pesquisa feita hoje no programa.",
+      "porque": "Divulgar a pesquisa em linguagem acessível, preservar a memória institucional e aproximar a universidade de estudantes, profissionais de saúde e do público.",
+      "acao": "O podcast foi planejado em duas temporadas, com oito a dez episódios por ano. A de 2026 entrevista professores, egressos e profissionais sobre a história da neurologia e do programa. A de 2027 vai tratar das linhas de pesquisa atuais e de seus resultados. Alunos de graduação, residentes e pós-graduandos participam da pauta, dos roteiros, das entrevistas e da edição, com supervisão docente.",
+      "efeitos": "Um acervo digital aberto e permanente, com transcrições e materiais complementares, e alunos com experiência em comunicação científica.",
+      "equipe": "Camila Castelo Branco Pupe (coordenação) e Osvaldo José Moreira do Nascimento",
+      "parceiros": "",
+      "imagem": "",
+      "imagem_descricao": "",
+      "destaque": false,
+      "evidencias": [
+        {
+          "titulo": "Episódios no YouTube",
+          "link": "https://www.youtube.com/@ppgneurologiaeneurocienciasuff",
+          "en": {
+            "titulo": "Episodes on YouTube"
+          },
+          "es": {
+            "titulo": "Episodios en YouTube"
+          }
+        }
+      ],
+      "en": {
+        "titulo": "NeuroUFF NeuroCast, the program's podcast",
+        "resumo": "Free audio and video episodes on the history of neurology at UFF and on the research the program does today.",
+        "porque": "To share research in plain language, preserve the institution's memory and bring the university closer to students, health professionals and the public.",
+        "acao": "The podcast was planned in two seasons, with eight to ten episodes a year. The 2026 season interviews professors, alumni and staff about the history of neurology and of the program. The 2027 season will cover the current research lines and their results. Undergraduates, residents and graduate students take part in planning, scripts, interviews and editing, under faculty supervision.",
+        "efeitos": "A permanent, open digital archive, with transcripts and supporting material, and students with experience in science communication.",
+        "equipe": "Camila Castelo Branco Pupe (lead) and Osvaldo José Moreira do Nascimento",
+        "parceiros": "",
+        "imagem_descricao": ""
+      },
+      "es": {
+        "titulo": "NeuroUFF NeuroCast, el pódcast del programa",
+        "resumo": "Episodios gratuitos en audio y video sobre la historia de la neurología en la UFF y la investigación que el programa hace hoy.",
+        "porque": "Divulgar la investigación en lenguaje accesible, preservar la memoria institucional y acercar la universidad a estudiantes, profesionales de la salud y al público.",
+        "acao": "El pódcast se planificó en dos temporadas, con ocho a diez episodios por año. La de 2026 entrevista a profesores, egresados y profesionales sobre la historia de la neurología y del programa. La de 2027 tratará de las líneas de investigación actuales y de sus resultados. Estudiantes de grado, residentes y posgraduandos participan en la pauta, los guiones, las entrevistas y la edición, con supervisión docente.",
+        "efeitos": "Un acervo digital abierto y permanente, con transcripciones y materiales complementarios, y estudiantes con experiencia en comunicación científica.",
+        "equipe": "Camila Castelo Branco Pupe (coordinación) y Osvaldo José Moreira do Nascimento",
+        "parceiros": "",
+        "imagem_descricao": ""
+      }
+    }
+  ],
+  "produtos": [],
+  "en": {
+    "lide": "How the program's research reaches patients, Brazil's public health system (SUS), schools and the public.",
+    "introducao": "Many of the program's research questions come from the outpatient clinics of Antônio Pedro University Hospital and go back to them as diagnostic criteria, patient registries and protocols. Others leave the university and reach schools and the public, in plain language. These are some of those cases."
+  },
+  "es": {
+    "lide": "Cómo la investigación del programa llega a los pacientes, al sistema público de salud (SUS), a las escuelas y al público.",
+    "introducao": "Muchas preguntas del programa nacen en los consultorios del Hospital Universitario Antônio Pedro y vuelven a ellos como criterios diagnósticos, registros de pacientes y protocolos. Otras salen de la universidad y llegan a las escuelas y al público, en lenguaje accesible. Estos son algunos de esos casos."
+  }
+}
