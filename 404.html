@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página não encontrada | PPG Neurologia e Neurociências – UFF</title><meta name="robots" content="noindex">
+<style>
+body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#13233a;background:#fff}
+main{max-width:720px;margin:0 auto;padding:12vh 24px}
+h1{font-size:2.2rem;line-height:1.1;margin:0 0 12px}
+p{color:#46566c}
+ul{padding:0;list-style:none;border-top:1px solid #c6d1dd}
+li{border-bottom:1px solid #dfe6ee}
+a{color:#1c4f8c}
+li a{display:block;padding:12px 0;font-weight:600;text-decoration:none}
+li a:hover{text-decoration:underline}
+@media (prefers-color-scheme:dark){body{background:#0c1522;color:#e6edf5}p{color:#a7b4c6}a{color:#8fb8ef}ul,li{border-color:#33465f}}
+</style></head>
+<body><main>
+<div data-idioma="pt" lang="pt-BR" data-titulo="Página não encontrada | PPG Neurologia e Neurociências – UFF">
+<h1>Página não encontrada</h1>
+<p>O endereço pode ter mudado com o novo site do PPG em Neurologia e Neurociências da UFF.</p>
+<ul><li><a data-ir="">Página inicial</a></li><li><a data-ir="editais/">Seleção e edital</a></li><li><a data-ir="docentes/">Docentes</a></li><li><a data-ir="cronograma/">Cronograma</a></li><li><a data-ir="documentos/">Normas e formulários</a></li><li><a data-ir="contato/">Contato</a></li></ul>
+</div>
+<div data-idioma="en" lang="en" data-titulo="Page not found | Neurology and Neuroscience Graduate Program – UFF" hidden>
+<h1>Page not found</h1>
+<p>The address may have changed with the new website of the UFF Graduate Program in Neurology and Neuroscience.</p>
+<ul><li><a data-ir="">Home page</a></li><li><a data-ir="editais/">Admissions and call</a></li><li><a data-ir="docentes/">Faculty</a></li><li><a data-ir="cronograma/">Calendar</a></li><li><a data-ir="documentos/">Rules and forms</a></li><li><a data-ir="contato/">Contact</a></li></ul>
+</div>
+<div data-idioma="es" lang="es" data-titulo="Página no encontrada | Posgrado en Neurología y Neurociencias – UFF" hidden>
+<h1>Página no encontrada</h1>
+<p>La dirección puede haber cambiado con el nuevo sitio del Posgrado en Neurología y Neurociencias de la UFF.</p>
+<ul><li><a data-ir="">Página de inicio</a></li><li><a data-ir="editais/">Admisión y convocatoria</a></li><li><a data-ir="docentes/">Docentes</a></li><li><a data-ir="cronograma/">Calendario</a></li><li><a data-ir="documentos/">Normas y formularios</a></li><li><a data-ir="contato/">Contacto</a></li></ul>
+</div>
+</main>
+<script>
+(function () {
+  var partes = location.pathname.split("/").filter(Boolean);
+  /* O idioma vem do endereço: /en/… ou /es/… (também dentro de /nome-do-repositorio/). */
+  var idioma = "pt";
+  for (var k = 0; k < Math.min(2, partes.length); k++) { if (partes[k] === "en" || partes[k] === "es") { idioma = partes[k]; break; } }
+  document.querySelectorAll("[data-idioma]").forEach(function (b) {
+    var este = b.getAttribute("data-idioma") === idioma;
+    b.hidden = !este;
+    if (este) { document.documentElement.lang = b.getAttribute("lang"); document.title = b.getAttribute("data-titulo"); }
+  });
+  var pre = idioma === "pt" ? "" : idioma + "/";
+  var candidatos = partes.length && partes[0] !== idioma ? ["/" + partes[0] + "/", "/"] : ["/"];
+  function aplicar(base) {
+    document.querySelectorAll("[data-ir]").forEach(function (a) { a.href = base + pre + a.getAttribute("data-ir"); });
+  }
+  aplicar("/");
+  (function testar(i) {
+    if (i >= candidatos.length) return;
+    fetch(candidatos[i] + "dados/geral.json", { method: "HEAD" }).then(function (r) {
+      if (r.ok) aplicar(candidatos[i]); else testar(i + 1);
+    }, function () { testar(i + 1); });
+  })(0);
+})();
+</script>
+</body></html>

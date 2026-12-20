@@ -1,0 +1,2487 @@
+# Configuração do painel de administração (Pages CMS – https://app.pagescms.org).
+# Cada item de "content" é um arquivo de dados/ com os campos que aparecem no painel.
+# Só altere este arquivo se a estrutura do site mudar.
+media:
+  input: midia
+  output: /midia
+  rename: safe
+  maxsize: 8MB
+settings:
+  content:
+    merge: true
+content:
+- name: geral
+  label: Informações gerais e contato
+  type: file
+  path: dados/geral.json
+  icon: Settings01
+  description: Nome do programa, aviso da página inicial, contato, redes sociais e links do rodapé.
+  fields:
+  - name: nome
+    label: Nome completo do programa
+    type: string
+    required: true
+  - name: nome_curto
+    label: Nome curto
+    type: string
+    description: Aparece em destaque na página inicial e no topo do site.
+    required: true
+  - name: instituicao
+    label: Instituição
+    type: string
+  - name: instituicao_link
+    label: Site da instituição
+    type: string
+    description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+  - name: unidade
+    label: Unidade
+    type: string
+  - name: unidade_link
+    label: Site da unidade
+    type: string
+    description: Aparece no alto de todas as páginas, no rodapé e na página Contato.
+  - name: chamada
+    label: Frase de apresentação da página inicial
+    type: text
+    description: Duas frases, no máximo. Aparece logo abaixo do nome do programa.
+  - name: imagem_destaque
+    label: Foto da página inicial (opcional)
+    type: image
+    description: Se preenchida, aparece ao lado do nome do programa. Prefira fotos verticais ou quadradas.
+  - name: imagem_destaque_descricao
+    label: Descrição da foto da página inicial
+    type: string
+    description: 'Descreva a foto para quem usa leitor de tela. Ex.: Alunos no laboratório de neurofisiologia.'
+  - name: vlibras
+    label: Mostrar o VLibras (tradutor para Libras)
+    type: boolean
+    description: Botão do governo federal, no canto da tela, que traduz para Libras o texto das páginas em português. Desmarque para esconder.
+  - name: logo
+    label: Logotipo
+    type: image
+    description: Aparece no topo de todas as páginas e no rodapé, num espaço redondo. Use PNG ou SVG com fundo transparente e pelo menos 256 px. Em branco, o site mostra o desenho de um neurônio.
+  - name: aviso
+    label: Aviso em destaque na página inicial
+    type: object
+    fields:
+    - name: mostrar
+      label: Mostrar o aviso
+      type: boolean
+    - name: situacao
+      label: Situação
+      type: select
+      description: 'Define a cor do aviso: verde para inscrições abertas, amarelo para em breve, azul para informativo e cinza para encerrado.'
+      options:
+        values:
+        - Inscrições abertas
+        - Em breve
+        - Informativo
+        - Encerrado
+    - name: texto
+      label: Texto do aviso
+      type: text
+      description: 'Uma ou duas frases. Ex.: Inscrições abertas até 20 de fevereiro.'
+    - name: link_texto
+      label: Texto do link
+      type: string
+      description: 'Ex.: Ver o edital'
+    - name: link
+      label: Endereço do link
+      type: string
+      description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: texto
+        label: Texto do aviso
+        type: text
+      - name: link_texto
+        label: Texto do link
+        type: string
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: texto
+        label: Texto do aviso
+        type: text
+      - name: link_texto
+        label: Texto do link
+        type: string
+  - name: contato
+    label: Contato
+    type: object
+    fields:
+    - name: email
+      label: E-mail da secretaria
+      type: string
+    - name: telefone
+      label: Telefone
+      type: string
+      description: Deixe em branco se não houver.
+    - name: horario
+      label: Horário de atendimento
+      type: string
+      description: 'Ex.: Segunda a sexta, das 9h às 16h. Deixe em branco se não quiser mostrar.'
+    - name: endereco
+      label: Endereço
+      type: text
+      description: Uma informação por linha.
+    - name: latitude
+      label: Latitude do mapa
+      type: string
+      description: 'Ex.: -22.8956413'
+    - name: longitude
+      label: Longitude do mapa
+      type: string
+      description: 'Ex.: -43.1114278'
+    - name: introducao
+      label: Texto de abertura da página Contato (opcional)
+      type: text
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: horario
+        label: Horário de atendimento
+        type: string
+      - name: introducao
+        label: Texto de abertura da página Contato
+        type: text
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: horario
+        label: Horário de atendimento
+        type: string
+      - name: introducao
+        label: Texto de abertura da página Contato
+        type: text
+  - name: redes
+    label: Redes sociais
+    type: object
+    fields:
+    - name: instagram
+      label: Instagram
+      type: string
+      description: Endereço completo do perfil. Deixe em branco para esconder.
+    - name: facebook
+      label: Facebook
+      type: string
+      description: Endereço completo da página. Deixe em branco para esconder.
+    - name: linkedin
+      label: LinkedIn
+      type: string
+      description: Endereço completo da página. Deixe em branco para esconder.
+    - name: youtube
+      label: YouTube
+      type: string
+      description: Endereço completo do canal. Deixe em branco para esconder.
+  - name: links_uteis
+    label: Links úteis do rodapé
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{titulo}'
+    fields:
+    - name: titulo
+      label: Título
+      type: string
+      required: true
+    - name: link
+      label: Endereço
+      type: string
+      description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+      required: true
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: titulo
+        label: Título
+        type: string
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: titulo
+        label: Título
+        type: string
+  - name: en
+    label: Em inglês (opcional)
+    type: object
+    description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+    fields:
+    - name: nome_curto
+      label: Nome curto
+      type: string
+    - name: unidade
+      label: Unidade
+      type: string
+    - name: chamada
+      label: Frase de apresentação da página inicial
+      type: text
+    - name: imagem_destaque_descricao
+      label: Descrição da foto da página inicial
+      type: string
+  - name: es
+    label: Em espanhol (opcional)
+    type: object
+    description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+    fields:
+    - name: nome_curto
+      label: Nome curto
+      type: string
+    - name: unidade
+      label: Unidade
+      type: string
+    - name: chamada
+      label: Frase de apresentação da página inicial
+      type: text
+    - name: imagem_destaque_descricao
+      label: Descrição da foto da página inicial
+      type: string
+- name: grupo-programa
+  label: O programa
+  type: group
+  items:
+  - name: programa
+    label: Apresentação
+    type: file
+    path: dados/programa.json
+    icon: Home01
+    fields:
+    - name: lide
+      label: Frase de abertura da página
+      type: text
+    - name: ano_inicio
+      label: Ano de início do mestrado
+      type: string
+    - name: apresentacao
+      label: Apresentação
+      type: rich-text
+      description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: missao
+      label: Missão
+      type: text
+      description: Uma frase. Aparece em destaque.
+    - name: valores
+      label: Valores
+      type: rich-text
+      description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: objetivos
+      label: Objetivos
+      type: string
+      description: Um objetivo por item.
+      list: true
+    - name: estrutura
+      label: Onde a pesquisa acontece
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{titulo}'
+      fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: texto
+        label: Texto
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: texto
+          label: Texto
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: texto
+          label: Texto
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: divulgacao
+      label: Divulgação científica
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{titulo}'
+      fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: texto
+        label: Texto
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: link
+        label: Link (opcional)
+        type: string
+        description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+      - name: link_texto
+        label: Texto do link
+        type: string
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: texto
+          label: Texto
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+        - name: link_texto
+          label: Texto do link
+          type: string
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: texto
+          label: Texto
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+        - name: link_texto
+          label: Texto do link
+          type: string
+    - name: parcerias_texto
+      label: Texto sobre as parcerias
+      type: rich-text
+      description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: parcerias
+      label: Parcerias
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{grupo}'
+      fields:
+      - name: grupo
+        label: Grupo
+        type: string
+        description: 'Ex.: No exterior'
+        required: true
+      - name: instituicoes
+        label: Instituições
+        type: string
+        description: Uma instituição por item.
+        list: true
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: grupo
+          label: Grupo
+          type: string
+        - name: instituicoes
+          label: Instituições
+          type: string
+          description: Uma instituição por item, na mesma ordem.
+          list: true
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: grupo
+          label: Grupo
+          type: string
+        - name: instituicoes
+          label: Instituições
+          type: string
+          description: Uma instituição por item, na mesma ordem.
+          list: true
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: lide
+        label: Frase de abertura da página
+        type: text
+      - name: apresentacao
+        label: Apresentação
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: missao
+        label: Missão
+        type: text
+      - name: valores
+        label: Valores
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: objetivos
+        label: Objetivos
+        type: string
+        description: Um objetivo por item.
+        list: true
+      - name: parcerias_texto
+        label: Texto sobre as parcerias
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: lide
+        label: Frase de abertura da página
+        type: text
+      - name: apresentacao
+        label: Apresentação
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: missao
+        label: Missão
+        type: text
+      - name: valores
+        label: Valores
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: objetivos
+        label: Objetivos
+        type: string
+        description: Um objetivo por item.
+        list: true
+      - name: parcerias_texto
+        label: Texto sobre as parcerias
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+  - name: historia
+    label: História
+    type: file
+    path: dados/historia.json
+    icon: Clock01
+    fields:
+    - name: lide
+      label: Frase de abertura da página
+      type: text
+    - name: introducao
+      label: Introdução
+      type: rich-text
+      description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: marcos
+      label: Marcos da linha do tempo
+      type: object
+      description: Cada marco vira um nó do axônio desenhado na página História.
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{ano} {titulo}'
+      fields:
+      - name: ano
+        label: Ano
+        type: string
+        description: 'Só o ano, com quatro dígitos. Ex.: 1995'
+        required: true
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: texto
+        label: Texto
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: texto
+          label: Texto
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: texto
+          label: Texto
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: coordenacoes
+      label: Coordenações
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{periodo}'
+      fields:
+      - name: periodo
+        label: Período
+        type: string
+        description: 'Ex.: 2024–2028'
+        required: true
+      - name: nomes
+        label: Coordenação
+        type: string
+        required: true
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: nomes
+          label: Coordenação
+          type: string
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: nomes
+          label: Coordenação
+          type: string
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: lide
+        label: Frase de abertura da página
+        type: text
+      - name: introducao
+        label: Introdução
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: lide
+        label: Frase de abertura da página
+        type: text
+      - name: introducao
+        label: Introdução
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+  - name: linhas
+    label: Linhas de pesquisa
+    type: file
+    path: dados/linhas.json
+    icon: Microscope
+    fields:
+    - name: introducao
+      label: Frase de abertura da página
+      type: text
+    - name: linhas
+      label: Linhas de pesquisa
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{numero}. {nome_curto}'
+      fields:
+      - name: id
+        label: Identificador
+        type: string
+        description: 'Não altere: liga a linha aos docentes. Para criar uma linha nova, use uma palavra sem acentos e peça a quem administra o site para incluí-la na lista de linhas dos docentes.'
+        required: true
+      - name: numero
+        label: Número da linha
+        type: number
+      - name: nome
+        label: Nome completo
+        type: string
+        required: true
+      - name: nome_curto
+        label: Nome curto
+        type: string
+        description: Usado nos filtros e na página inicial.
+      - name: resumo
+        label: Resumo
+        type: text
+        description: Uma frase.
+      - name: descricao
+        label: Descrição
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: nome
+          label: Nome completo
+          type: string
+        - name: nome_curto
+          label: Nome curto
+          type: string
+        - name: resumo
+          label: Resumo
+          type: text
+        - name: descricao
+          label: Descrição
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: nome
+          label: Nome completo
+          type: string
+        - name: nome_curto
+          label: Nome curto
+          type: string
+        - name: resumo
+          label: Resumo
+          type: text
+        - name: descricao
+          label: Descrição
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+  - name: impacto
+    label: Impacto na sociedade
+    type: file
+    path: dados/impacto.json
+    icon: Globe02
+    description: Casos em que a pesquisa do programa chega aos pacientes, ao SUS, às escolas e ao público, e a produção em destaque.
+    fields:
+    - name: lide
+      label: Frase de abertura da página
+      type: text
+    - name: introducao
+      label: Introdução
+      type: rich-text
+      description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: casos
+      label: Casos de impacto
+      type: object
+      description: A ordem da lista é a ordem da página.
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{titulo}'
+      fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: dimensao
+        label: Área do impacto
+        type: select
+        description: Vira filtro na página.
+        options:
+          values:
+          - Diagnóstico e tratamento
+          - Saúde pública e SUS
+          - Inovação e tecnologia
+          - Educação e divulgação
+          - Políticas públicas
+      - name: situacao
+        label: Situação (opcional)
+        type: select
+        options:
+          values:
+          - Em andamento
+          - Concluído
+      - name: desde
+        label: Ano de início (opcional)
+        type: string
+      - name: resumo
+        label: Resumo
+        type: text
+        description: Uma frase. Aparece no cartão e na página inicial.
+      - name: porque
+        label: Por que importa
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: acao
+        label: O que o programa faz
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: efeitos
+        label: Resultados
+        type: rich-text
+        description: O que já mudou ou o que se espera mudar. Em projetos em andamento, o título da seção vira “Resultados esperados”.
+      - name: equipe
+        label: Equipe
+        type: string
+        description: Docentes e discentes envolvidos.
+      - name: parceiros
+        label: Parceiros (opcional)
+        type: string
+      - name: imagem
+        label: Imagem (opcional)
+        type: image
+        description: Envie uma imagem JPG, PNG ou WebP de até 2 MB.
+      - name: imagem_descricao
+        label: Descrição da imagem
+        type: string
+        description: Descreva a imagem para quem usa leitor de tela.
+      - name: destaque
+        label: Mostrar na página inicial
+        type: boolean
+        description: A página inicial mostra os três primeiros casos marcados.
+      - name: evidencias
+        label: Comprovações (artigos, reportagens, documentos)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{titulo}'
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+          required: true
+        - name: link
+          label: Link
+          type: string
+          description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+        - name: en
+          label: Em inglês (opcional)
+          type: object
+          description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+          fields:
+          - name: titulo
+            label: Título
+            type: string
+        - name: es
+          label: Em espanhol (opcional)
+          type: object
+          description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+          fields:
+          - name: titulo
+            label: Título
+            type: string
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: resumo
+          label: Resumo
+          type: text
+        - name: porque
+          label: Por que importa
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+        - name: acao
+          label: O que o programa faz
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+        - name: efeitos
+          label: Resultados
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+        - name: equipe
+          label: Equipe
+          type: string
+        - name: parceiros
+          label: Parceiros
+          type: string
+        - name: imagem_descricao
+          label: Descrição da imagem
+          type: string
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: resumo
+          label: Resumo
+          type: text
+        - name: porque
+          label: Por que importa
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+        - name: acao
+          label: O que o programa faz
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+        - name: efeitos
+          label: Resultados
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+        - name: equipe
+          label: Equipe
+          type: string
+        - name: parceiros
+          label: Parceiros
+          type: string
+        - name: imagem_descricao
+          label: Descrição da imagem
+          type: string
+    - name: produtos
+      label: Produção em destaque
+      type: object
+      description: Os produtos que o programa escolhe destacar (artigos, protocolos, softwares, materiais). Em branco, a seção não aparece.
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{ano} {titulo}'
+      fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: tipo
+        label: Tipo
+        type: select
+        options:
+          values:
+          - Artigo
+          - Livro ou capítulo
+          - Protocolo ou diretriz
+          - Registro ou base de dados
+          - Software ou aplicativo
+          - Patente
+          - Material didático
+          - Podcast ou vídeo
+          - Curso ou evento
+          - Outro
+      - name: ano
+        label: Ano
+        type: number
+      - name: autores
+        label: Autores
+        type: string
+        description: Como na publicação.
+      - name: com_discentes
+        label: Tem discente ou egresso do programa entre os autores
+        type: boolean
+      - name: comentario
+        label: Por que é um destaque (opcional)
+        type: text
+        description: Uma ou duas frases.
+      - name: link
+        label: DOI ou endereço
+        type: string
+        description: 'Ex.: https://doi.org/10.1590/0004-282X20150178'
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: comentario
+          label: Por que é um destaque
+          type: text
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: comentario
+          label: Por que é um destaque
+          type: text
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: lide
+        label: Frase de abertura da página
+        type: text
+      - name: introducao
+        label: Introdução
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: lide
+        label: Frase de abertura da página
+        type: text
+      - name: introducao
+        label: Introdução
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+  - name: avaliacao
+    label: Autoavaliação e planejamento
+    type: file
+    path: dados/avaliacao.json
+    icon: Analytics01
+    description: Como funciona a autoavaliação, resultados de cada rodada e metas do planejamento estratégico.
+    fields:
+    - name: lide
+      label: Frase de abertura da página
+      type: text
+    - name: processo
+      label: Como funciona a autoavaliação
+      type: rich-text
+      description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: etapas
+      label: Etapas do ciclo
+      type: object
+      description: Aparecem como um ciclo numerado, na ordem da lista.
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{titulo}'
+      fields:
+      - name: titulo
+        label: Etapa
+        type: string
+        required: true
+      - name: texto
+        label: Explicação
+        type: text
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Etapa
+          type: string
+        - name: texto
+          label: Explicação
+          type: text
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Etapa
+          type: string
+        - name: texto
+          label: Explicação
+          type: text
+    - name: participantes
+      label: Quem participa
+      type: rich-text
+      description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: comissao
+      label: Comissão de autoavaliação (opcional)
+      type: object
+      description: Em branco, a página não mostra a comissão.
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{nome}'
+      fields:
+      - name: nome
+        label: Nome
+        type: string
+        required: true
+      - name: funcao
+        label: Função ou segmento
+        type: string
+        description: 'Ex.: Representante discente'
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: funcao
+          label: Função ou segmento
+          type: string
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: funcao
+          label: Função ou segmento
+          type: string
+    - name: ciclos
+      label: Resultados de cada rodada
+      type: object
+      description: A rodada mais recente deve ficar no alto da lista. Em branco, a seção não aparece.
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{periodo}'
+      fields:
+      - name: periodo
+        label: Rodada
+        type: string
+        description: 'Ex.: 2026/2'
+        required: true
+      - name: participacao
+        label: Participação (opcional)
+        type: string
+        description: 'Ex.: 31 docentes e discentes responderam.'
+      - name: resultados
+        label: Principais resultados
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: acoes
+        label: O que mudou a partir deles
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: relatorio
+        label: Link do relatório (opcional)
+        type: string
+        description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+      - name: arquivo
+        label: Relatório enviado ao site (opcional)
+        type: file
+        description: PDF. Tem preferência sobre o link.
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: participacao
+          label: Participação
+          type: string
+        - name: resultados
+          label: Principais resultados
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+        - name: acoes
+          label: O que mudou a partir deles
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: participacao
+          label: Participação
+          type: string
+        - name: resultados
+          label: Principais resultados
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+        - name: acoes
+          label: O que mudou a partir deles
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: planejamento
+      label: Planejamento estratégico
+      type: object
+      fields:
+      - name: titulo
+        label: Título
+        type: string
+      - name: texto
+        label: Apresentação
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: link
+        label: Link do documento
+        type: string
+        description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+      - name: arquivo
+        label: Documento enviado ao site (opcional)
+        type: file
+        description: PDF. Tem preferência sobre o link.
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: texto
+          label: Apresentação
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: texto
+          label: Apresentação
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: metas
+      label: Metas do planejamento, por ano
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{ano} {tema}'
+      fields:
+      - name: ano
+        label: Ano
+        type: string
+        description: 'Ex.: 2027'
+        required: true
+      - name: tema
+        label: Tema do ano
+        type: string
+      - name: itens
+        label: Metas
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{titulo}'
+        fields:
+        - name: titulo
+          label: Meta
+          type: string
+          required: true
+        - name: descricao
+          label: O que será feito
+          type: text
+        - name: situacao
+          label: Situação (opcional)
+          type: select
+          description: Em branco, a meta aparece sem selo. Quando alguma meta tiver situação, a página mostra o total de concluídas.
+          options:
+            values:
+            - Concluída
+            - Em andamento
+            - Prevista
+        - name: evidencia
+          label: Link de comprovação (opcional)
+          type: string
+          description: Página, documento ou publicação que mostra o andamento da meta.
+        - name: evidencia_texto
+          label: Texto do link de comprovação
+          type: string
+        - name: en
+          label: Em inglês (opcional)
+          type: object
+          description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+          fields:
+          - name: titulo
+            label: Meta
+            type: string
+          - name: descricao
+            label: O que será feito
+            type: text
+          - name: evidencia_texto
+            label: Texto do link de comprovação
+            type: string
+        - name: es
+          label: Em espanhol (opcional)
+          type: object
+          description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+          fields:
+          - name: titulo
+            label: Meta
+            type: string
+          - name: descricao
+            label: O que será feito
+            type: text
+          - name: evidencia_texto
+            label: Texto do link de comprovação
+            type: string
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: tema
+          label: Tema do ano
+          type: string
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: tema
+          label: Tema do ano
+          type: string
+    - name: referencias
+      label: Documentos e referências
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{titulo}'
+      fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: descricao
+        label: Descrição (opcional)
+        type: string
+      - name: link
+        label: Link
+        type: string
+        description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: descricao
+          label: Descrição
+          type: string
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: descricao
+          label: Descrição
+          type: string
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: lide
+        label: Frase de abertura da página
+        type: text
+      - name: processo
+        label: Como funciona a autoavaliação
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: participantes
+        label: Quem participa
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: lide
+        label: Frase de abertura da página
+        type: text
+      - name: processo
+        label: Como funciona a autoavaliação
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: participantes
+        label: Quem participa
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+  - name: noticias
+    label: Notícias
+    type: file
+    path: dados/noticias.json
+    icon: News
+    fields:
+    - name: introducao
+      label: Frase de abertura da página (opcional)
+      type: text
+    - name: noticias
+      label: Notícias
+      type: object
+      description: As três mais recentes aparecem na página inicial. Sem notícias, o item Notícias some do menu.
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{data} {titulo}'
+      fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: data
+        label: Data
+        type: date
+        required: true
+      - name: resumo
+        label: Resumo
+        type: text
+        description: Uma ou duas frases. Aparece na lista e na página inicial.
+      - name: corpo
+        label: Texto completo
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: imagem
+        label: Imagem (opcional)
+        type: image
+        description: Envie uma imagem JPG, PNG ou WebP de até 2 MB.
+      - name: imagem_descricao
+        label: Descrição da imagem
+        type: string
+        description: Descreva a imagem para quem usa leitor de tela.
+      - name: link
+        label: Link externo (opcional)
+        type: string
+        description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+      - name: link_texto
+        label: Texto do link
+        type: string
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+  - name: galeria
+    label: Galeria de fotos
+    type: file
+    path: dados/galeria.json
+    icon: Image01
+    fields:
+    - name: introducao
+      label: Frase de abertura da página (opcional)
+      type: text
+    - name: fotos
+      label: Fotos
+      type: object
+      description: Sem fotos, o item Galeria some do menu.
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{legenda}'
+      fields:
+      - name: imagem
+        label: Foto
+        type: image
+        description: Envie uma imagem JPG, PNG ou WebP de até 2 MB.
+        required: true
+      - name: legenda
+        label: Legenda
+        type: string
+        description: 'Ex.: Defesa de dissertação'
+      - name: descricao
+        label: Descrição para leitor de tela
+        type: string
+        description: Descreva o que aparece na foto.
+      - name: data
+        label: Data (opcional)
+        type: date
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+- name: grupo-selecao-ensino
+  label: Seleção e ensino
+  type: group
+  items:
+  - name: selecao
+    label: Seleção e editais
+    type: file
+    path: dados/selecao.json
+    icon: Megaphone01
+    fields:
+    - name: introducao
+      label: Texto de abertura da página
+      type: rich-text
+      description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: editais
+      label: Editais
+      type: object
+      description: O primeiro da lista aparece em destaque como edital atual. Os demais aparecem como anteriores.
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{titulo}'
+      fields:
+      - name: titulo
+        label: Título
+        type: string
+        description: 'Ex.: Edital 01/2027 – Mestrado Acadêmico'
+        required: true
+      - name: situacao
+        label: Situação
+        type: select
+        options:
+          values:
+          - Inscrições abertas
+          - Em andamento
+          - Em breve
+          - Encerrado
+      - name: resumo
+        label: Resumo (opcional)
+        type: text
+      - name: link
+        label: Link do edital
+        type: string
+        description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: resumo
+          label: Resumo
+          type: text
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: resumo
+          label: Resumo
+          type: text
+    - name: materiais
+      label: Materiais da seleção
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{titulo}'
+      fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: descricao
+        label: Descrição (opcional)
+        type: string
+      - name: link
+        label: Link
+        type: string
+        description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: descricao
+          label: Descrição
+          type: string
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: descricao
+          label: Descrição
+          type: string
+    - name: taxa
+      label: Taxa de inscrição
+      type: object
+      fields:
+      - name: titulo
+        label: Título
+        type: string
+      - name: texto
+        label: Texto
+        type: text
+      - name: link
+        label: Link para emitir a GRU
+        type: string
+        description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: texto
+          label: Texto
+          type: text
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: texto
+          label: Texto
+          type: text
+    - name: passos
+      label: Passo a passo da inscrição
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{titulo}'
+      fields:
+      - name: titulo
+        label: Passo
+        type: string
+        required: true
+      - name: texto
+        label: Explicação
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Passo
+          type: string
+        - name: texto
+          label: Explicação
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Passo
+          type: string
+        - name: texto
+          label: Explicação
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: perguntas
+      label: Perguntas frequentes
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{pergunta}'
+      fields:
+      - name: pergunta
+        label: Pergunta
+        type: string
+        required: true
+      - name: resposta
+        label: Resposta
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: pergunta
+          label: Pergunta
+          type: string
+        - name: resposta
+          label: Resposta
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: pergunta
+          label: Pergunta
+          type: string
+        - name: resposta
+          label: Resposta
+          type: rich-text
+          description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Texto de abertura da página
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Texto de abertura da página
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+  - name: cronograma
+    label: Cronograma
+    type: file
+    path: dados/cronograma.json
+    icon: Calendar03
+    fields:
+    - name: titulo
+      label: Título da página
+      type: string
+      description: 'Ex.: Cronograma acadêmico 2027'
+    - name: introducao
+      label: Frase de abertura da página (opcional)
+      type: text
+    - name: observacao
+      label: Observação ao fim da página (opcional)
+      type: rich-text
+      description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: eventos
+      label: Datas
+      type: object
+      description: 'A ordem não importa: o site organiza as datas por mês. Os nomes das atividades aparecem em português também nas versões em inglês e espanhol.'
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{inicio} {titulo}'
+      fields:
+      - name: titulo
+        label: O que acontece
+        type: string
+        required: true
+      - name: tipo
+        label: Tipo
+        type: select
+        description: Seleção, Disciplina, Reunião, Prazo, Evento ou Defesa. O tipo vira filtro na página e define a cor da etiqueta.
+        options:
+          values:
+          - Seleção
+          - Disciplina
+          - Reunião
+          - Prazo
+          - Evento
+          - Defesa
+      - name: inicio
+        label: Data (ou início do período)
+        type: date
+      - name: fim
+        label: Fim do período (opcional)
+        type: date
+        description: Preencha só quando a atividade dura vários dias.
+      - name: semanal
+        label: Acontece toda semana entre o início e o fim
+        type: boolean
+        description: 'Para disciplinas: o dia da semana é o mesmo da data de início.'
+      - name: a_definir
+        label: Data ainda não definida
+        type: boolean
+      - name: detalhe
+        label: Detalhe (opcional)
+        type: string
+        description: 'Ex.: Obrigatória'
+      - name: local
+        label: Local (opcional)
+        type: string
+      - name: link
+        label: Link (opcional)
+        type: string
+        description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: titulo
+        label: Título da página
+        type: string
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+      - name: observacao
+        label: Observação ao fim da página
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: titulo
+        label: Título da página
+        type: string
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+      - name: observacao
+        label: Observação ao fim da página
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+  - name: disciplinas
+    label: Disciplinas
+    type: file
+    path: dados/disciplinas.json
+    icon: Book02
+    fields:
+    - name: introducao
+      label: Frase de abertura da página (opcional)
+      type: text
+    - name: disciplinas
+      label: Disciplinas
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{nome}'
+      fields:
+      - name: nome
+        label: Nome
+        type: string
+        required: true
+      - name: codigo
+        label: Código (opcional)
+        type: string
+      - name: nivel
+        label: Nível
+        type: select
+        options:
+          values:
+          - Mestrado
+          - Doutorado
+          multiple: true
+      - name: tipo
+        label: Tipo
+        type: select
+        options:
+          values:
+          - Obrigatória
+          - Optativa
+      - name: carga_horaria
+        label: Carga horária (horas)
+        type: number
+      - name: creditos
+        label: Créditos
+        type: number
+      - name: responsaveis
+        label: Docentes responsáveis (opcional)
+        type: string
+      - name: ementa
+        label: Ementa (opcional)
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+  - name: direitos
+    label: Direitos e deveres
+    type: file
+    path: dados/direitos.json
+    icon: Scales01
+    fields:
+    - name: introducao
+      label: Frase de abertura da página
+      type: text
+    - name: observacao
+      label: Observação ao fim da página
+      type: rich-text
+      description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: discentes
+      label: Cartilha dos discentes
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{titulo}'
+      fields:
+      - name: titulo
+        label: Seção
+        type: string
+        required: true
+      - name: itens
+        label: Itens
+        type: string
+        description: Um item por linha da lista.
+        list: true
+    - name: docentes
+      label: Cartilha dos docentes
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{titulo}'
+      fields:
+      - name: titulo
+        label: Seção
+        type: string
+        required: true
+      - name: itens
+        label: Itens
+        type: string
+        description: Um item por linha da lista.
+        list: true
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+      - name: observacao
+        label: Observação ao fim da página
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+      - name: observacao
+        label: Observação ao fim da página
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+- name: grupo-pessoas
+  label: Pessoas
+  type: group
+  items:
+  - name: coordenacao
+    label: Coordenação e secretaria
+    type: file
+    path: dados/coordenacao.json
+    icon: UserStar01
+    fields:
+    - name: lide
+      label: Frase de abertura da página
+      type: text
+    - name: texto
+      label: Texto
+      type: rich-text
+      description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: membros
+      label: Pessoas
+      type: object
+      description: As funções mais comuns (Coordenadora, Vice-coordenador, Secretário…) aparecem traduzidas automaticamente nas versões em inglês e espanhol.
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{funcao}: {nome}'
+      fields:
+      - name: nome
+        label: Nome
+        type: string
+        required: true
+      - name: funcao
+        label: Função
+        type: string
+        description: 'Ex.: Coordenadora'
+      - name: periodo
+        label: Período
+        type: string
+        description: 'Ex.: 2024–2028'
+      - name: lattes
+        label: Currículo Lattes
+        type: string
+        description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+      - name: email
+        label: E-mail (opcional)
+        type: string
+      - name: foto
+        label: Foto (opcional)
+        type: image
+        description: Em branco, o site usa a foto cadastrada em Docentes. Para quem não é docente, como a secretaria, envie aqui. Sem foto, aparecem as iniciais.
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: lide
+        label: Frase de abertura da página
+        type: text
+      - name: texto
+        label: Texto
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: lide
+        label: Frase de abertura da página
+        type: text
+      - name: texto
+        label: Texto
+        type: rich-text
+        description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
+  - name: docentes
+    label: Docentes
+    type: file
+    path: dados/docentes.json
+    icon: TeacherIcon
+    fields:
+    - name: introducao
+      label: Frase de abertura da página (opcional)
+      type: text
+      description: Em branco, o site escreve um resumo com o número de docentes de cada categoria.
+    - name: docentes
+      label: Docentes
+      type: object
+      description: A lista é exibida em ordem alfabética.
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{nome}'
+      fields:
+      - name: nome
+        label: Nome
+        type: string
+        required: true
+      - name: categoria
+        label: Categoria
+        type: select
+        required: true
+        options:
+          values:
+          - Permanente
+          - Colaborador
+          - Externo
+          - Visitante
+      - name: linhas
+        label: Linhas de pesquisa
+        type: select
+        options:
+          values:
+          - value: experimental
+            label: Neurociência Experimental
+          - value: translacional
+            label: Neurociência Translacional
+          - value: neurologia
+            label: Neurologia (aspectos sociais, epidemiológicos, clínicos…)
+          multiple: true
+      - name: area
+        label: Temas de pesquisa (opcional)
+        type: string
+        description: 'Ex.: neuropatias periféricas, neurofisiologia clínica'
+      - name: email
+        label: E-mail
+        type: string
+      - name: lattes
+        label: Currículo Lattes
+        type: string
+        description: Endereço completo, como http://lattes.cnpq.br/0000000000000000
+      - name: orcid
+        label: ORCID (opcional)
+        type: string
+        description: O código de 16 dígitos, como 0000-0002-1825-0097, ou o endereço completo do perfil.
+      - name: scholar
+        label: Google Acadêmico (opcional)
+        type: string
+        description: Endereço completo do perfil no Google Acadêmico.
+      - name: orientandos
+        label: Recebe orientandos no próximo edital
+        type: boolean
+        description: Aparece como selo na lista de docentes e vira um filtro para os candidatos.
+      - name: foto
+        label: Foto (opcional)
+        type: image
+        description: Foto de rosto, de preferência quadrada e com pelo menos 300 px. Sem foto, o site mostra as iniciais.
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+  - name: discentes
+    label: Discentes
+    type: file
+    path: dados/discentes.json
+    icon: StudentIcon
+    fields:
+    - name: introducao
+      label: Frase de abertura da página (opcional)
+      type: text
+    - name: discentes
+      label: Discentes
+      type: object
+      description: A lista é exibida em ordem alfabética.
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{nome}'
+      fields:
+      - name: nome
+        label: Nome
+        type: string
+        required: true
+      - name: nivel
+        label: Nível
+        type: select
+        required: true
+        options:
+          values:
+          - Mestrado
+          - Doutorado
+      - name: orientador
+        label: Orientador(a) (opcional)
+        type: string
+      - name: ingresso
+        label: Ano de ingresso (opcional)
+        type: string
+      - name: lattes
+        label: Currículo Lattes (opcional)
+        type: string
+        description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+  - name: egressos
+    label: Egressos
+    type: file
+    path: dados/egressos.json
+    icon: Mortarboard01
+    fields:
+    - name: introducao
+      label: Frase de abertura da página (opcional)
+      type: text
+    - name: formulario
+      label: Link do formulário de atualização (opcional)
+      type: string
+      description: Endereço de um formulário (por exemplo, do Google Forms) em que o egresso conta onde atua hoje. Em branco, o botão da página abre um e-mail para a secretaria.
+    - name: egressos
+      label: Egressos
+      type: object
+      description: Quem fez mestrado e doutorado no programa entra uma vez em cada nível. Os campos de atuação aparecem na página quando preenchidos.
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{ano} {nome}'
+      fields:
+      - name: nome
+        label: Nome
+        type: string
+        required: true
+      - name: nivel
+        label: Nível
+        type: select
+        required: true
+        options:
+          values:
+          - Mestrado
+          - Doutorado
+      - name: ano
+        label: Ano da defesa
+        type: number
+        required: true
+      - name: trabalho
+        label: Título da dissertação ou tese (opcional)
+        type: string
+      - name: orientador
+        label: Orientador(a) (opcional)
+        type: string
+      - name: link
+        label: Link para o trabalho (opcional)
+        type: string
+        description: 'Ex.: endereço do trabalho no Repositório Institucional da UFF.'
+      - name: lattes
+        label: Currículo Lattes (opcional)
+        type: string
+        description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+      - name: atuacao
+        label: Onde atua hoje (opcional)
+        type: string
+        description: 'Cargo e instituição. Ex.: Professora de Neurologia na UFRJ. Publique só com autorização do egresso.'
+      - name: setor
+        label: Setor de atuação (opcional)
+        type: select
+        description: Alimenta o resumo “Onde estão os egressos”, no alto da página.
+        options:
+          values:
+          - Ensino superior e pesquisa
+          - Doutorado ou pós-doutorado
+          - Saúde pública (SUS)
+          - Saúde privada
+          - Gestão e políticas públicas
+          - Empresas e inovação
+          - Outro
+      - name: local
+        label: Cidade e país (opcional)
+        type: string
+        description: 'Ex.: Niterói (RJ), Brasil'
+      - name: atualizado
+        label: Ano da informação (opcional)
+        type: number
+        description: Ano em que o egresso informou ou confirmou esses dados.
+    - name: destaques
+      label: Egressos em destaque
+      type: object
+      description: Casos de sucesso de egressos, mostrados no alto da página Egressos e na página inicial. Publique só com autorização da pessoa.
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{nome}'
+      fields:
+      - name: nome
+        label: Nome
+        type: string
+        required: true
+      - name: nivel
+        label: Nível
+        type: select
+        options:
+          values:
+          - Mestrado
+          - Doutorado
+      - name: ano
+        label: Ano da defesa
+        type: number
+      - name: atuacao
+        label: Onde atua hoje
+        type: string
+        description: Cargo e instituição.
+      - name: texto
+        label: Trajetória
+        type: text
+        description: Três ou quatro frases sobre o que a pessoa fez depois da titulação e como a formação no programa contribuiu.
+      - name: foto
+        label: Foto (opcional)
+        type: image
+        description: Envie uma imagem JPG, PNG ou WebP de até 2 MB.
+      - name: lattes
+        label: Currículo Lattes (opcional)
+        type: string
+        description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: atuacao
+          label: Onde atua hoje
+          type: string
+        - name: texto
+          label: Trajetória
+          type: text
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: atuacao
+          label: Onde atua hoje
+          type: string
+        - name: texto
+          label: Trajetória
+          type: text
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+  - name: posdoc
+    label: Pós-doutorado
+    type: file
+    path: dados/posdoc.json
+    icon: UserGroup
+    fields:
+    - name: introducao
+      label: Frase de abertura da página (opcional)
+      type: text
+    - name: posdoc
+      label: Pesquisadores em pós-doutorado
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{nome}'
+      fields:
+      - name: nome
+        label: Nome
+        type: string
+        required: true
+      - name: supervisor
+        label: Supervisor(a)
+        type: string
+      - name: projeto
+        label: Projeto (opcional)
+        type: string
+      - name: periodo
+        label: Período (opcional)
+        type: string
+      - name: lattes
+        label: Currículo Lattes
+        type: string
+        description: Endereço completo (https://…) ou uma página do site, como `/editais/`.
+      - name: email
+        label: E-mail (opcional)
+        type: string
+      - name: foto
+        label: Foto (opcional)
+        type: image
+        description: Envie uma imagem JPG, PNG ou WebP de até 2 MB.
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: introducao
+        label: Frase de abertura da página
+        type: text
+- name: documentos
+  label: Normas e formulários
+  type: file
+  path: dados/documentos.json
+  icon: Folder01
+  fields:
+  - name: introducao
+    label: Frase de abertura da página
+    type: text
+  - name: grupos
+    label: Grupos de documentos
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{titulo}'
+    fields:
+    - name: titulo
+      label: Nome do grupo
+      type: string
+      description: 'Ex.: Formulários'
+      required: true
+    - name: descricao
+      label: Descrição (opcional)
+      type: text
+    - name: itens
+      label: Documentos
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{titulo}'
+      fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: descricao
+        label: Descrição (opcional)
+        type: string
+      - name: link
+        label: Link
+        type: string
+        description: Endereço do documento (Google Drive, site da UFF etc.). Se você enviar o arquivo no campo abaixo, deixe este em branco.
+      - name: arquivo
+        label: Arquivo enviado ao site (opcional)
+        type: file
+        description: PDF, DOCX ou planilha. Tem preferência sobre o link.
+      - name: en
+        label: Em inglês (opcional)
+        type: object
+        description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: descricao
+          label: Descrição
+          type: string
+      - name: es
+        label: Em espanhol (opcional)
+        type: object
+        description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: descricao
+          label: Descrição
+          type: string
+    - name: en
+      label: Em inglês (opcional)
+      type: object
+      description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+      fields:
+      - name: titulo
+        label: Nome do grupo
+        type: string
+      - name: descricao
+        label: Descrição
+        type: text
+    - name: es
+      label: Em espanhol (opcional)
+      type: object
+      description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+      fields:
+      - name: titulo
+        label: Nome do grupo
+        type: string
+      - name: descricao
+        label: Descrição
+        type: text
+  - name: en
+    label: Em inglês (opcional)
+    type: object
+    description: Tradução para a versão em inglês do site. Em branco, aparece o texto em português.
+    fields:
+    - name: introducao
+      label: Frase de abertura da página
+      type: text
+  - name: es
+    label: Em espanhol (opcional)
+    type: object
+    description: Tradução para a versão em espanhol do site. Em branco, aparece o texto em português.
+    fields:
+    - name: introducao
+      label: Frase de abertura da página
+      type: text
+- name: paginas
+  label: Páginas extras
+  type: file
+  path: dados/paginas.json
+  icon: File01
+  fields:
+  - name: paginas
+    label: Páginas extras
+    type: object
+    description: Use para conteúdos que não cabem nas outras páginas, como um evento ou um comunicado longo.
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{titulo}'
+    fields:
+    - name: titulo
+      label: Título
+      type: string
+      required: true
+    - name: endereco
+      label: Endereço
+      type: string
+      description: 'Palavras sem acentos, separadas por hífen. Ex.: eventos-2027. A página fica em /pagina/?p=eventos-2027.'
+      required: true
+    - name: resumo
+      label: Resumo
+      type: text
+      description: Aparece abaixo do título e no menu.
+    - name: menu
+      label: Mostrar no menu
+      type: select
+      options:
+        values:
+        - Nenhum
+        - Programa
+        - Pessoas
+        - Ensino
+    - name: corpo
+      label: Conteúdo
+      type: rich-text
+      description: Aceita **negrito**, *itálico*, listas e links. Para links internos, use endereços como `/docentes/`.
