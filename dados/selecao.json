@@ -1,5 +1,21 @@
 {
   "introducao": "O programa seleciona alunos para o mestrado acadêmico por edital público. Requisitos, documentos, vagas e etapas estão sempre no edital, e as datas também aparecem no cronograma.",
+  "inscricao": {
+    "titulo": "Formulário de inscrição",
+    "texto": "Preencha o formulário de inscrição e envie os dados solicitados.",
+    "link": "https://docs.google.com/forms/d/e/1FAIpQLSe5MbyEheSPjIvTItB3VoG0L1B8V9lZCUMShQS88_o6NmHlfg/viewform?usp=publish-editor",
+    "botao": "Acessar formulário",
+    "en": {
+      "titulo": "Application form",
+      "texto": "Complete the application form and submit the requested information.",
+      "botao": "Open application form"
+    },
+    "es": {
+      "titulo": "Formulario de inscripción",
+      "texto": "Complete el formulario de inscripción y envíe la información solicitada.",
+      "botao": "Acceder al formulario"
+    }
+  },
   "editais": [
     {
       "titulo": "Edital 01/2026 – Mestrado Acadêmico",

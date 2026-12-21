@@ -1256,6 +1256,7 @@ kbd {
 }
 .edital-atual h2 { margin: 6px 0 4px; font-size: 1.5rem; }
 .edital-atual p { margin: 0; color: var(--tinta-2); }
+.edital-acoes { display: flex; flex-direction: column; gap: 10px; }
 @media (max-width: 680px) { .edital-atual { grid-template-columns: minmax(0, 1fr); } }
 .passos { list-style: none; margin: 0; padding: 0; counter-reset: passo; border-top: 1px solid var(--grade-forte); }
 .passos li {

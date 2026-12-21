@@ -858,6 +858,7 @@
     const mostrar = futuras.length ? futuras : datas.slice(-4);
     const materiais = lista(s, 'materiais').filter((m) => texto(m.titulo));
     const taxa = s.taxa || {};
+    const inscricao = s.inscricao || {};
     const email = g.contato && texto(g.contato.email);
     const classeSit = (sit) => ({ 'inscricoes-abertas': 'etiqueta-aberto', 'em-breve': 'etiqueta-embreve', 'em-andamento': 'etiqueta-selecao' }[slug(sit)] || '');
     const itemEdital = (e, descricao) => ({ titulo: L(e, 'titulo'), descricao, link: e.link, _local: !emPortugues(e, 'titulo') });
@@ -871,7 +872,10 @@
           <h2${lg(atual, 'titulo')}>${L(atual, 'titulo')}</h2>
           ${texto(L(atual, 'resumo')) ? html`<p${lg(atual, 'resumo')}>${L(atual, 'resumo')}</p>` : ''}
         </div>
-        ${texto(atual.link) ? html`<a class="botao" href="${url(atual.link)}"${alvoExterno(atual.link)}>${tr('Abrir o edital')}</a>` : ''}
+        ${texto(atual.link) || texto(inscricao.link) ? html`<div class="edital-acoes">
+          ${texto(atual.link) ? html`<a class="botao botao-contorno" href="${url(atual.link)}"${alvoExterno(atual.link)}>${tr('Abrir o edital')}</a>` : ''}
+          ${texto(inscricao.link) ? html`<a class="botao" href="${url(inscricao.link)}"${alvoExterno(inscricao.link)}${lg(inscricao, 'botao')}>${texto(L(inscricao, 'botao')) || tr('Acessar formulário')}</a>` : ''}
+        </div>` : ''}
       </div>` : vazio(tr('Nenhum edital publicado no momento. Acompanhe esta página e as redes sociais do programa.'))}
       ${g.aviso && g.aviso.mostrar && texto(g.aviso.texto) ? html`<div style="margin-top:16px">${aviso({ ...g.aviso, link: '' })}</div>` : ''}
       </section>
