@@ -1,5 +1,5 @@
 {
-  "nome": "Programa de Pós-Graduação em Neurologia e Neurociências",
+  "nome": "Programa de Pós-Graduação Stricto Sensu em Neurologia e Neurociências",
   "nome_curto": "Neurologia e Neurociências",
   "instituicao": "Universidade Federal Fluminense",
   "instituicao_link": "https://www.uff.br/",
@@ -8,8 +8,8 @@
   "chamada": "Pós-graduação stricto sensu da Universidade Federal Fluminense, em Niterói. Mestrado acadêmico com pesquisa que vai do laboratório ao ambulatório do Hospital Universitário Antônio Pedro.",
   "imagem_destaque": "",
   "imagem_destaque_descricao": "",
-  "logo": "/midia/logo-ppg.png",
   "vlibras": true,
+  "logo": "/midia/logo-ppg.png",
   "aviso": {
     "mostrar": true,
     "situacao": "Encerrado",
