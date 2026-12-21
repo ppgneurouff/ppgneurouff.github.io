@@ -2,7 +2,7 @@
 
 Site estático do Programa de Pós-Graduação Stricto Sensu em Neurologia e Neurociências da Universidade Federal Fluminense.
 
-- **Hospedagem:** GitHub Pages (gratuita, com HTTPS), publicada pela ação **Publicar o site** (`.github/workflows/publicar.yml`).
+- **Hospedagem:** GitHub Pages (gratuita, com HTTPS), publicada pela ação **Publicar o site** (`.github/workflows/publicar.yml`) a cada alteração na branch `main`.
   Em **Settings › Pages**, a opção **Source** deve estar em **GitHub Actions**.
 - **Painel de administração:** Pages CMS, em <https://app.pagescms.org>, ligado a este repositório.
 
@@ -33,15 +33,8 @@ assets/fontes/             fonte Archivo (licença SIL Open Font License, ver OF
 
 ## Publicação, buscadores e redes sociais
 
-A cada alteração, a ação **Publicar o site** abre cada página num navegador sem tela e grava o
-conteúdo pronto dentro do HTML (`.github/scripts/prerenderizar.py`), para que buscadores e quem
-estiver sem JavaScript vejam o texto completo. Quem visita continua vendo a página montada na hora,
-com os dados mais recentes. A ação também completa as páginas com os endereços absolutos que o
-Google e as redes sociais usam (endereço canônico, versões em inglês e espanhol, imagem de
-compartilhamento), acrescenta à página inicial os dados estruturados do programa (schema.org) e
-gera o `sitemap.xml` e o `robots.txt`. O endereço vem do próprio GitHub Pages, então tudo se
-ajusta sozinho quando o domínio mudar. Para acompanhar o site no Google, cadastre-o no
-Google Search Console e envie o endereço do `sitemap.xml`.
+A ação **Publicar o site** envia os arquivos da raiz do repositório ao GitHub Pages. As páginas
+montam o conteúdo no navegador a partir dos arquivos em `dados/`.
 
 ## Acessibilidade em Libras
 
